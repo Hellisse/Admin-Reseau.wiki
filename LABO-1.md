@@ -49,9 +49,30 @@ Après votre choix de mot de passe, un reboot de l'installation sera nécessaire
 
 ***
 
+Une adresse vous est normalement donnez sur la page du hosting, vous pouvez vous connectez à l'IP en question.
 
+Il se peut qu'une page vous confirmant que ce site est dangereux apparaissent, sélectionnez les paramètres avancés puis cliquez sur l'option pour accéder au site.
 
+Par la suite, vous devriez arrivé sur une page vous demandant le mot de passe initialisez sur l'interface du root (le fameux _password_123_) ainsi qu'un pseudo d'utilisateur.
 
+* User name : root
+* Password : password_123
 
+![Image6](https://github.com/Hellisse/Admin-Reseau/assets/92528653/7be4e5a3-7a9b-4975-80f3-9c620dc627bc)
 
+***
+
+Il reste une dernière chose à faire sur VMWare, il vous est demandez de d'abord fermer la machine virtuelle.
+
+Nous allons maintenant rajoutez de l'espace de stockage pour les futurs machines virtuelles, rendez-vous dans l'onglet VM est sélectionnez "settings".
+
+![Image7](https://github.com/Hellisse/Admin-Reseau/assets/92528653/75ad60bb-d1df-4d2f-b687-1521cf4020c2)
+
+Vous pouvez ensuite sélectionnez "Add" comme sur le screenshot ci-dessous.
+
+![Image8](https://github.com/Hellisse/Admin-Reseau/assets/92528653/88362ae5-40d2-48ee-9703-aad612d261c2)
+
+Cliquez sur "Hard disk"
+
+***
 
