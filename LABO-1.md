@@ -84,3 +84,20 @@ Cliquez sur "Hard disk" et sur "next" par la suite. Vous devriez atteindre un pa
 
 ***
 
+On peut maintenant redémarrez la machine virtuelle et se rendre sur le panel principale du site. La première étape avant d'installez les machines virtuelle **Centos-7** est de créer un disque de stockage.
+
+1. Cliquez sur l'onglet storage.
+
+![Image10](https://github.com/Hellisse/Admin-Reseau/assets/92528653/876e1375-7b0d-492e-bf84-a2cae2e188be)
+
+2. cliquez sur "new datastore".
+
+![Image11](https://github.com/Hellisse/Admin-Reseau/assets/92528653/24dc8cb9-018d-459d-9ebf-e404d125e898)
+
+3. Cela devrait vous dirigez vers un panel "Select creation type" où vous devriez simplement cliquez sur "next". Nous allons, pour le nom, le nommer "datastore-60". Tapez next par la suite.
+
+![Image12](https://github.com/Hellisse/Admin-Reseau/assets/92528653/e4ef6096-f128-47bc-a9d2-67a2a36b14aa)
+
+4. Dans le panel "Select partitioning options" cliquez sur "next" et ensuite sur "Finish".
+
+Nous pouvons désormais créer nos machines virtuelles.
