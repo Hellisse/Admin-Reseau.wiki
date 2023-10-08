@@ -108,3 +108,78 @@ Ouvrez l'onglet "Virtual machines" et cliquez sur "create/register"
 
 ![Image13](https://github.com/Hellisse/Admin-Reseau/assets/92528653/ba874aac-8fce-4fea-a1e6-e80a7832d64f)
 
+![Image14](https://github.com/Hellisse/Admin-Reseau/assets/92528653/e2defbec-2b7e-455d-a04b-52b4a452e031)
+
+
+***
+
+"Create a new virtual machine" puis appuyez sur "next".
+
+* Pour le nom, nous mettrons "Centos-clients".
+* Nous ne changeons rien dans "Compatability".
+* Sélectionnez Linux dans "Guest OS family".
+* Sélectionnez CentOS 7 (64-bits) pour "Guest OS version".
+
+![Image15](https://github.com/Hellisse/Admin-Reseau/assets/92528653/629f5f3e-f275-4607-972e-f7cab9c18f5d)
+
+Continuez sur "next".
+
+***
+
+Dans "Select storage", sélectionnez le nouveau stockage créer antérieurement (le "datastore-60").
+
+![Image16](https://github.com/Hellisse/Admin-Reseau/assets/92528653/3a6917ed-b2dc-4397-bca3-0395ceb3504d)
+
+Nous n'allons touché à rien dans le panel "Customize settings", juste cliquez sur "next" et ensuite finalisez en appuyant sur "finish".
+
+***
+
+Répétez la même procedure pour la seconde machine virtuelle avec pour seul différence son nom, vous l'appellerez ici "Centos-serveur".
+
+![Image17](https://github.com/Hellisse/Admin-Reseau/assets/92528653/df3c3901-2364-4a8d-8810-434edd5c5f6c)
+
+***
+
+Configurons maintenant le **vswitch** pour le réseau.
+
+Rendez vous dans l'onglet "networking". Faites ensuite un clique droit sur ce même onglet et sélectionnez "Add port group".
+
+![Image18](https://github.com/Hellisse/Admin-Reseau/assets/92528653/8834e1d5-edef-4ab1-bfd6-cb44dcc4a123)
+
+![Image19](https://github.com/Hellisse/Admin-Reseau/assets/92528653/f5a77cdd-7596-416d-a16a-b60ed202cc23)
+
+Nous allons ajoutez deux groupes, le premier s'appellera VLAN10 et le second VLAN20.
+
+![Image20](https://github.com/Hellisse/Admin-Reseau/assets/92528653/43b8362d-1105-472a-b25c-2423c6d66bf8)
+
+On va maintenant créer une nouvelle machine virtuelle qui servira de routeur. Les étapes sont les mêmes que les précédentes à la différence que nous l’appellerons « router ».
+
+***
+
+On va maintenant déplacer le port client dans le VLAN10 qui sera le port client. Dans l'onglet "virtual machines", cliquez sur la machine client "Centos-client" puis sur "Edit".
+
+![Image21](https://github.com/Hellisse/Admin-Reseau/assets/92528653/e998efc2-21a9-46ee-8322-00a9770c2da4)
+
+![Image22](https://github.com/Hellisse/Admin-Reseau/assets/92528653/e26c9b8f-ec1c-4b6a-b435-2a2301f2cc4e)
+
+Scrollez jusqu’à "Network Adapter 1", la valeur par défaut devrait être "VM Network" changez la en "VLAN10". Et cliquez sur "Save".
+
+![Image23](https://github.com/Hellisse/Admin-Reseau/assets/92528653/619c0976-d9b9-4e86-9095-b5feb5c9024a)
+
+On va faire la même chose pour le « Centos-Serveur », mais cette fois le mettre dans le « VLAN20 ».
+
+***
+
+Nous devons maintenant rajoutez le router dans les 2 groupes. L'opération ne change pas pour le premier VLAN (le 10 ici).
+
+![Image24](https://github.com/Hellisse/Admin-Reseau/assets/92528653/5ccfdabe-e3e5-4abb-9765-bc4950f02ead)
+
+Néanmoins, il est nécessaire pour le deuxième d’ajouter un nouveau _network adapter_ qu’on configura sur le VLAN20.
+
+![Image25](https://github.com/Hellisse/Admin-Reseau/assets/92528653/6143310a-d337-4556-b1f0-fe552cf61ee0)
+
+Il faudra par la suite en ajouter un troisième avec comme valeur **VM Network**.
+
+***
+
+Pour continuez, nous allons désormais rajoutez les OS à chaque VM. Rendez-vous sur la page d'édition de la VM et scrollez jusqu'à trouver l'option _CD/DVD Drive 1_. 
