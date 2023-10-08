@@ -29,3 +29,9 @@ Vous pouvez passez les prochaines interfaces jusqu'à arriver à celle demandant
 
 ***
 
+Les autres interfaces peuvent être passer avec un rapide point d'arrêt sur la quantité de mémoire où resterons ici sur du 4 GO de RAM ainsi que l'espace alloué pour le stockage avec 140 GO de place.
+
+Finalisez l'installation une fois que tous cela est fait.
+
+## Configurez la machine ESXI
+
