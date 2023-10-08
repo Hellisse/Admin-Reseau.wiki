@@ -101,3 +101,10 @@ On peut maintenant redémarrez la machine virtuelle et se rendre sur le panel pr
 4. Dans le panel "Select partitioning options" cliquez sur "next" et ensuite sur "Finish".
 
 Nous pouvons désormais créer nos machines virtuelles.
+
+***
+
+Ouvrez l'onglet "Virtual machines" et cliquez sur "create/register"
+
+![Image13](https://github.com/Hellisse/Admin-Reseau/assets/92528653/ba874aac-8fce-4fea-a1e6-e80a7832d64f)
+
