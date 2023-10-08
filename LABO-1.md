@@ -8,6 +8,10 @@ Pour commencer notre infrastructure, il nous faut tout d'abord trois composantes
 
 * [Télécharger CentOS 7 ISO](https://ftp.belnet.be/mirrors/CentOS/7/isos/x86_64/)
 
+
+***
+
+
 Une fois les contenus téléchargé, vous pouvez lancer VMWare (installez le si se n'est pas déjà fait) et allez dans l'onglet "File" pour créer une nouvelle machine virtuelle.
 
 Activé l'installation custom et sélectionnez la dernière compatibilité du hardware en **ESXI**.
