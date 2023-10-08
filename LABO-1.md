@@ -11,3 +11,12 @@ Une fois les contenus téléchargé, vous pouvez lancer VMWare (installez le si 
 Activé l'installation custom et sélectionnez la dernière compatibilité du hardware en **ESXI**.
 
 ![Image1](https://github.com/Hellisse/Admin-Reseau/assets/92528653/f2fb4804-651b-4b97-9154-3920494896d8)
+
+Suite à la selection, il vous sera demandé dans la page qui suit de sélectionnez une configuration. Nous allons donc ici prendre la deuxième option pour pouvoir intégré l'ISO VMVisor.
+
+Vous pouvez passez les prochaines interfaces jusqu'à arriver à celle demandant le nombre de processus et ces coeurs. Leurs nombres peuvent être choisi en fonction de vos circonstances mais pour ce tuto, nous utiliserons un processeur avec 2 coeurs.
+
+![Image2](https://github.com/Hellisse/Admin-Reseau/assets/92528653/7a78e8d8-452d-4bae-ad60-a536f1a65177)
+
+
+
