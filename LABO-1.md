@@ -1,5 +1,3 @@
-
-***
 Pour commencer notre infrastructure, il nous faut tout d'abord trois composantes :
 
 * [Télécharger l'outil VM (Virtual Machine) Workstation](https://www.vmware.com/fr/products/workstation-pro/workstation-pro-evaluation.html)
