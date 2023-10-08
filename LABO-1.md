@@ -183,3 +183,60 @@ Il faudra par la suite en ajouter un troisième avec comme valeur **VM Network**
 ***
 
 Pour continuez, nous allons désormais rajoutez les OS à chaque VM. Rendez-vous sur la page d'édition de la VM et scrollez jusqu'à trouver l'option _CD/DVD Drive 1_. 
+
+![Image26](https://github.com/Hellisse/Admin-Reseau/assets/92528653/6e0d81e8-420b-4571-862f-889062dfd4ad)
+
+1. Changer "Host Device" par "Datastore ISO file" et cochez "Connect at power on".
+2. Cliquez ensuite sur "Browse".
+3. Dans ce nouveau menu, cliquez tout en sélectionnant « datastore-60 » l'option "upload". Sélectionnez dans votre explorateur de fichier votre fichier ISO de Centos-7.
+
+![Image27](https://github.com/Hellisse/Admin-Reseau/assets/92528653/c647ac99-e76d-48cb-a789-9ec48c7ef64d)
+
+![Image28](https://github.com/Hellisse/Admin-Reseau/assets/92528653/3d72b71c-9fd5-4a62-b252-0acca44639e2)
+
+Sélectionnez le disque en question, vous devriez avoir ceci par la suite.
+
+![Image29](https://github.com/Hellisse/Admin-Reseau/assets/92528653/47906eda-0c55-4b9b-8602-ec730161a585)
+
+## Lançons les machines!
+
+Nous pouvons lancer la machine et cliquez sur la fenêtre du centOS.
+
+![Image30](https://github.com/Hellisse/Admin-Reseau/assets/92528653/a30dbf22-b726-435e-8750-98754cc83b2c)
+
+![Image31](https://github.com/Hellisse/Admin-Reseau/assets/92528653/cb8c8733-0a27-4e45-9d59-2363c47d1963)
+
+Une fois la machine démarrée et après un peu de temps, un menu de choix devrait se présenter à vous. Sélectionner avec les flèches du clavier « install Centos 7 » et appuyez sur « Enter ».
+
+![Image32](https://github.com/Hellisse/Admin-Reseau/assets/92528653/73b4e4a0-6f2f-4cce-aab3-cda32a6b075a)
+
+Vous devrez attendre un petit moment avant que cette fenêtre s'affiche.
+
+![Image33](https://github.com/Hellisse/Admin-Reseau/assets/92528653/78c7294b-479d-412a-8192-b713e5c9cd71)
+
+Choisissez la langue que vous préférez, nous allons dans notre cas prendre "français belgique".
+
+***
+
+Après cela, vous sélectionnerez "Destination d'installation" sur le menu qui suit. Terminez l'installation juste après la sélection.
+
+![Image34](https://github.com/Hellisse/Admin-Reseau/assets/92528653/38727bbd-01b2-43ff-abd6-e171357e06f8)
+
+En attendant que tous cela s'installe, allez sur "Mot de passe administrateur".
+
+![Image35](https://github.com/Hellisse/Admin-Reseau/assets/92528653/d7eb7857-f18e-43a9-894e-a02cb2308891)
+
+Définissez le même mot de passe que d'habitude (pour nous _password_123_) et cliquez ensuite sur "terminé".
+
+Maintenant, sélectionnez la création d'utilisateur,
+
+![Image36](https://github.com/Hellisse/Admin-Reseau/assets/92528653/2ad5e343-af28-4241-b94e-363987d51dbf)
+
+Comme c’est le client, nous mettrons "client" pour "nom et prénom" ainsi que le "nom d’utilisateur". Pour le mot de passe, restons sur du "Password_123".
+
+![Image37](https://github.com/Hellisse/Admin-Reseau/assets/92528653/ae48268c-1870-4b58-9ef8-fd1c36df99fd)
+
+Cliquez sur terminé, et attendez par la suite la fin de l'installation.
+
+***
+
