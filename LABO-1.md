@@ -292,6 +292,7 @@ Redémarrez juste après puis connectez vous en utilisant `su`.
 Tapez les commandes suivantes : 
 
 > yum install net-tools
+
 > yum install bind-tool
 
 Faites _TOUTES_ ces mêmes étapes pour le Serveur avec comme adresse **192.168.20.1/24** et passerelle **192.168.20.254**.
