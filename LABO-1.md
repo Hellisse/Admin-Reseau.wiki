@@ -35,3 +35,19 @@ Finalisez l'installation une fois que tous cela est fait.
 
 ## Configurez la machine ESXI
 
+![Image3](https://github.com/Hellisse/Admin-Reseau/assets/92528653/029b5752-1804-4f23-8e53-976057d6e7a0)
+
+Lancez la machine virtuelle, vous devriez arrivé sur l'interface ci-dessus.
+
+Acceptez les termes suivant jusqu'à arriver à la page d'initialisation du "_ROOT password_" (mot de passe du racine). Choisissez le mot de passe de votre choix, mais gardez en tête que les caractères rentrez ne sont pas forcément les caractères décris sur votre clavier. Dans note cas, nous prendrons le mot de passe **password_123**.
+
+![Image4](https://github.com/Hellisse/Admin-Reseau/assets/92528653/44c4e830-ad4a-4331-8d75-93ccc9ab515f)
+
+
+***
+
+
+
+
+
+
