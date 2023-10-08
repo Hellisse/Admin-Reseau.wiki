@@ -43,8 +43,12 @@ Acceptez les termes suivant jusqu'à arriver à la page d'initialisation du "_RO
 
 ![Image4](https://github.com/Hellisse/Admin-Reseau/assets/92528653/44c4e830-ad4a-4331-8d75-93ccc9ab515f)
 
+Après votre choix de mot de passe, un reboot de l'installation sera nécessaire (il le vous sera demandez dans les interfaces suivantes). Vous devriez arrivez à une page de hosting après ca finalisation.
+
+![Image5](https://github.com/Hellisse/Admin-Reseau/assets/92528653/b6a2682c-05e5-4686-a868-e1d182a6a837)
 
 ***
+
 
 
 
