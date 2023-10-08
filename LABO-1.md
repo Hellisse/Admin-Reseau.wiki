@@ -72,7 +72,15 @@ Vous pouvez ensuite sélectionnez "Add" comme sur le screenshot ci-dessous.
 
 ![Image8](https://github.com/Hellisse/Admin-Reseau/assets/92528653/88362ae5-40d2-48ee-9703-aad612d261c2)
 
-Cliquez sur "Hard disk"
+Cliquez sur "Hard disk" et sur "next" par la suite. Vous devriez atteindre un panel vous demandant un type de disque (Normalement **Select a disk type**) dont vous ne devez pas changer, laisser le sur _SCSI_.
+
+1. Dans ce nouveau panel "Select Disk", laissez l'option "Create a new virtual disk" et cliquez sur "next".
+
+2. Dans le panel « Specify Disk Capacity », sélectionnez 60 GB et sélectionnez "Split virtual disk into multiple files".
+
+3. Vous pouvez passez les prochains panels et finir la configuration.
+
+![Image9](https://github.com/Hellisse/Admin-Reseau/assets/92528653/5dbcdee0-d8e3-4e06-abf0-d1755b53017a)
 
 ***
 
