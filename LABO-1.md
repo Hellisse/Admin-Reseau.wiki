@@ -236,7 +236,67 @@ Comme c’est le client, nous mettrons "client" pour "nom et prénom" ainsi que 
 
 ![Image37](https://github.com/Hellisse/Admin-Reseau/assets/92528653/ae48268c-1870-4b58-9ef8-fd1c36df99fd)
 
-Cliquez sur terminé, et attendez par la suite la fin de l'installation.
+Cliquez sur terminé, et attendez par la suite la fin de l'installation. Redémarrez une fois l'installation completé.
 
 ***
+
+Vous pouvez maintenant vous connectez avec l'utilisateur "client" et le mot de passe "password_123".
+
+![Image38](https://github.com/Hellisse/Admin-Reseau/assets/92528653/0ad3ec5f-332f-4c2d-9b0e-413630c3c01d)
+
+Rentrez la commande `su` et le mot de passe par la suite, maintenant vous êtes en super utilisateur.
+
+***
+
+Utilisez la commande nmtui pour configurez le réseau.
+
+![Image39](https://github.com/Hellisse/Admin-Reseau/assets/92528653/91abd0aa-9b06-490b-a3b1-6592ea176edc)
+
+Sélectionnez "modifier une connexion" puis appuyez sur "modifier".
+
+![Image40](https://github.com/Hellisse/Admin-Reseau/assets/92528653/ac505135-7964-44b5-9e0d-2deb4d99080a)
+
+Allez dans la configuration **IPV4** et et sélectionnez "Manuel".
+
+![Image41](https://github.com/Hellisse/Admin-Reseau/assets/92528653/7d185de5-046f-40c7-98d4-75ec2755dc4f)
+
+***
+
+Ensuite sélectionnez "Afficher" et mettez comme adresse après avoir cliquez sur "ajouter" **192.168.10.1/24**, comme passerelle **192.168.10.254** et comme serveur DNS **1.1.1.1**. Cliquez ensuite sur validé.
+
+![Image42](https://github.com/Hellisse/Admin-Reseau/assets/92528653/4e618919-d70b-4ccf-b263-a8566de4e5e5)
+
+***
+
+Pour cette étape, nous allons activer le réseau : 
+
+1. vi /etc/sysconfig/network-scripts/ifcfg-ens192.
+2. Appuyez sur "i".
+3. Changer la ligne "ONBOOT=no" par "ONBOOT=yes".
+4. Appuyez sur "echap" ensuite sur "wq" et appuyez sur "entrer".
+
+![Image43](https://github.com/Hellisse/Admin-Reseau/assets/92528653/3ba780ad-63a4-4b11-98ae-c17027187146)
+
+Vous devrez redémarrez la VM pour appliquez les changements.
+
+***
+
+Nous allons maintenant installez quelques outils pour vérifier que tout fonctionnera sans problèmes.
+
+Retourner dans les paramètres de la VM et mettez "VM Network" pour le _Network Adapter_.
+
+![Image44](https://github.com/Hellisse/Admin-Reseau/assets/92528653/3293e01c-264c-4049-8dba-7346eece4485)
+
+Redémarrez juste après puis connectez vous en utilisant `su`.
+
+Tapez les commandes suivantes : 
+
+> yum install net-tools
+> yum install bind-tool
+
+Faites _TOUTES_ ces mêmes étapes pour le Serveur avec comme adresse **192.168.20.1/24** et passerelle **192.168.20.254**.
+
+***
+
+On va maintenant ajouter le routage IP sur la VM router. Rendez-vous sur le VM du routeur
 
