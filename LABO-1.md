@@ -333,5 +333,36 @@ On va maintenant ajouter le routage IP sur la VM router. Rendez-vous sur le VM d
 
 Utilisez ensuite la commande `sysctl -p /etc/sysct.conf` et ensuite `service network restart`.
 
+On peut maintenant utiliser la commande `nmtui` et d'abord configurer l'interface *ens224* avec comme adresse IP `192.168.20.254` et DNS `1.1.1.1`.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/3f38930a-2e4e-4a44-b5d9-a4146222fc86)
+
+Et maintenant aller dans **ens256** et cette fois mettre l'IP `192.168.10.254`, le DNS reste le même.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b8b078b5-539c-45d0-835a-f083a6366ad9)
+
+Vous pouvez retourner sur le client et le serveur pour leur changer leur **Default Gateway** et mettre respectivement les adresses `192.168.10.254` pour le client et `192.168.20.254` pour le serveur. N'oubliez pas la commande `systemctl restart network` pour que les modifications soient prises en compte.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/763e57b4-bb35-48b7-872b-6af45ad3b841)
+
+
+On va maintenant activer la NAT sur le Router et autoriser les requêtes HTTP. Utilisez ces 3 commandes :
+- `iptables -t nat -A POSTROUTING -o ens192 -j MASQUERADE`
+- `firewall-cmd --zone=public --add-masquerade`
+- `firewall-cmd --reload`
+
+Sur le serveur, il faut autoriser les requêtes vers le port 80 (HTTP), on va utiliser ces commandes :
+- `firewall-cmd --add-port=80/tcp --permanent`
+- `firewall-cmd --reload`
+On va maintenant configurer le serveur HTTP via la commande `vi /etc/httpd/conf/httpd.conf` et modifier ajouter la ligne suivante :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7ee1c0f2-6d1e-4be0-855b-4b3fd64564f2)
+
+Le serveur web peut enfin démarrer via la commande `systemctl start httpd`
+
+
+
+
+
 
 
