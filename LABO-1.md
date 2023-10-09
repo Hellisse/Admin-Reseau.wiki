@@ -1,13 +1,18 @@
-Pour commencer notre infrastructure, il nous faut tout d'abord trois composantes :
+## Avant de commencer
+<details>
+<summary>Pour commencer notre infrastructure, il nous faut tout d'abord trois composantes :</summary>
 
 * [Télécharger l'outil VM (Virtual Machine) Workstation](https://www.vmware.com/fr/products/workstation-pro/workstation-pro-evaluation.html)
 
 * [Télécharger un hyperviseur ESXi VM Ware](https://customerconnect.vmware.com/en/evalcenter?p=free-esxi8)
 
 * [Télécharger CentOS 7 ISO](https://ftp.belnet.be/mirrors/CentOS/7/isos/x86_64/)
+</details>
 
 
-***
+## Configurer le superviseur sur VMware
+<details>
+<summary>Configurer le superviseur sur VMware :</summary>
 
 
 Une fois les contenus téléchargé, vous pouvez lancer VMWare (installez le si se n'est pas déjà fait) et allez dans l'onglet "File" pour créer une nouvelle machine virtuelle.
@@ -18,7 +23,6 @@ Activé l'installation custom et sélectionnez la dernière compatibilité du ha
 
 
 ***
-
 
 Suite à la selection, il vous sera demandé dans la page qui suit de sélectionnez une configuration. Nous allons donc ici prendre la deuxième option pour pouvoir intégré l'ISO VMVisor.
 
@@ -32,8 +36,12 @@ Vous pouvez passez les prochaines interfaces jusqu'à arriver à celle demandant
 Les autres interfaces peuvent être passer avec un rapide point d'arrêt sur la quantité de mémoire où resterons ici sur du 4 GO de RAM ainsi que l'espace alloué pour le stockage avec 140 GO de place.
 
 Finalisez l'installation une fois que tous cela est fait.
+</details>
 
-## Configurez la machine ESXI
+## Configurer la machine ESXI
+<details>
+<summary>Configurer la machine ESXI :</summary>
+
 
 ![Image3](https://github.com/Hellisse/Admin-Reseau/assets/92528653/029b5752-1804-4f23-8e53-976057d6e7a0)
 
@@ -60,13 +68,14 @@ Une fois sur le panel, rendez-vous dans "Configure Management Network" ensuite "
 Et notez l'adresse IP que vous voyez pour "Default Gateway" on en aura besoin plus tard.
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b3464b1c-9f84-4597-9895-5b7dac1c6ce2)
+</details>
 
 
+## Accéder au panel de l'hyperviseur :
+<details>
+<summary>Accéder au panel de l'hyperviseur :</summary>
 
-
-***
-
-Une adresse vous est normalement donnez sur la page du hosting, vous pouvez vous connectez à l'IP en question.
+Une adresse vous est normalement donnée sur la page du hosting, vous pouvez vous connectez à l'IP en question.
 
 Il se peut qu'une page vous confirmant que ce site est dangereux apparaissent, sélectionnez les paramètres avancés puis cliquez sur l'option pour accéder au site.
 
@@ -76,16 +85,21 @@ Par la suite, vous devriez arrivé sur une page vous demandant le mot de passe i
 * Password : Password_123
 
 ![Image6](https://github.com/Hellisse/Admin-Reseau/assets/92528653/7be4e5a3-7a9b-4975-80f3-9c620dc627bc)
+</details>
 
-***
 
-Il reste une dernière chose à faire sur VMWare, il vous est demandez de d'abord fermer la machine virtuelle.
+## Ajouter un espace de stockage :
+<details>
+<summary>Ajouter un espace de stockage :</summary>
 
-Nous allons maintenant rajoutez de l'espace de stockage pour les futurs machines virtuelles, rendez-vous dans l'onglet VM est sélectionnez "settings".
+
+Il reste une dernière chose à faire sur VMWare, il vous est demandé de d'abord fermer la machine virtuelle.
+
+Nous allons maintenant, rajoutez de l'espace de stockage pour les futures machines virtuelles, rendez-vous dans l'onglet VM est sélectionnez "settings".
 
 ![Image7](https://github.com/Hellisse/Admin-Reseau/assets/92528653/75ad60bb-d1df-4d2f-b687-1521cf4020c2)
 
-Vous pouvez ensuite sélectionnez "Add" comme sur le screenshot ci-dessous.
+Vous pouvez ensuite sélectionner "Add" comme sur le screenshot ci-dessous.
 
 ![Image8](https://github.com/Hellisse/Admin-Reseau/assets/92528653/88362ae5-40d2-48ee-9703-aad612d261c2)
 
@@ -95,32 +109,33 @@ Cliquez sur "Hard disk" et sur "next" par la suite. Vous devriez atteindre un pa
 
 2. Dans le panel « Specify Disk Capacity », sélectionnez 60 GB et sélectionnez "Split virtual disk into multiple files".
 
-3. Vous pouvez passez les prochains panels et finir la configuration.
+3. Vous pouvez passer les prochains panels et finir la configuration.
 
 ![Image9](https://github.com/Hellisse/Admin-Reseau/assets/92528653/5dbcdee0-d8e3-4e06-abf0-d1755b53017a)
 
-***
-
-On peut maintenant redémarrez la machine virtuelle et se rendre sur le panel principale du site. La première étape avant d'installez les machines virtuelle **Centos-7** est de créer un disque de stockage.
+On peut maintenant redémarrer la machine virtuelle et se rendre sur le panel principal du site. La première étape avant d'installez les machines virtuelle **Centos-7** est de créer un disque de stockage.
 
 1. Cliquez sur l'onglet storage.
 
 ![Image10](https://github.com/Hellisse/Admin-Reseau/assets/92528653/876e1375-7b0d-492e-bf84-a2cae2e188be)
 
-2. cliquez sur "new datastore".
+2. Cliquez sur "new datastore".
 
 ![Image11](https://github.com/Hellisse/Admin-Reseau/assets/92528653/24dc8cb9-018d-459d-9ebf-e404d125e898)
 
-3. Cela devrait vous dirigez vers un panel "Select creation type" où vous devriez simplement cliquez sur "next". Nous allons, pour le nom, le nommer "datastore-60". Tapez next par la suite.
+3. Cela devrait vous diriger vers un panel "Select creation type" où vous devriez simplement cliquez sur "next". Nous allons, pour le nom, le nommer "datastore-60". Tapez next par la suite.
 
 ![Image12](https://github.com/Hellisse/Admin-Reseau/assets/92528653/e4ef6096-f128-47bc-a9d2-67a2a36b14aa)
 
 4. Dans le panel "Select partitioning options" cliquez sur "next" et ensuite sur "Finish".
 
 Nous pouvons désormais créer nos machines virtuelles.
+</details>
 
-***
 
+## Créer les machines virtuelles :
+<details>
+<summary>Créer les machines virtuelles :</summary>
 Ouvrez l'onglet "Virtual machines" et cliquez sur "create/register"
 
 ![Image13](https://github.com/Hellisse/Admin-Reseau/assets/92528653/ba874aac-8fce-4fea-a1e6-e80a7832d64f)
@@ -128,7 +143,7 @@ Ouvrez l'onglet "Virtual machines" et cliquez sur "create/register"
 ![Image14](https://github.com/Hellisse/Admin-Reseau/assets/92528653/e2defbec-2b7e-455d-a04b-52b4a452e031)
 
 
-***
+
 
 "Create a new virtual machine" puis appuyez sur "next".
 
@@ -154,12 +169,16 @@ Nous n'allons touché à rien dans le panel "Customize settings", juste cliquez 
 Répétez la même procedure pour la seconde machine virtuelle avec pour seul différence son nom, vous l'appellerez ici "Centos-serveur".
 
 ![Image17](https://github.com/Hellisse/Admin-Reseau/assets/92528653/df3c3901-2364-4a8d-8810-434edd5c5f6c)
+</details>
 
-***
+## Configuration du  et du réseau :
+<details>
+<summary>Configuration du vswitch et du réseau :</summary>
+
 
 Configurons maintenant le **vswitch** pour le réseau.
 
-Rendez vous dans l'onglet "networking". Faites ensuite un clique droit sur ce même onglet et sélectionnez "Add port group".
+Rendez-vous dans l'onglet "networking". Faites ensuite un clique droit sur ce même onglet et sélectionnez "Add port group".
 
 ![Image18](https://github.com/Hellisse/Admin-Reseau/assets/92528653/8834e1d5-edef-4ab1-bfd6-cb44dcc4a123)
 
@@ -187,7 +206,7 @@ On va faire la même chose pour le « Centos-Serveur », mais cette fois le mett
 
 ***
 
-Nous devons maintenant rajoutez le router dans les 2 groupes. L'opération ne change pas pour le premier VLAN (le 10 ici).
+Nous devons maintenant, rajoutez le router dans les 2 groupes. L'opération ne change pas pour le premier VLAN (le 10 ici).
 
 ![Image24](https://github.com/Hellisse/Admin-Reseau/assets/92528653/5ccfdabe-e3e5-4abb-9765-bc4950f02ead)
 
@@ -196,10 +215,14 @@ Néanmoins, il est nécessaire pour le deuxième d’ajouter un nouveau _network
 ![Image25](https://github.com/Hellisse/Admin-Reseau/assets/92528653/6143310a-d337-4556-b1f0-fe552cf61ee0)
 
 Il faudra par la suite en ajouter un troisième avec comme valeur **VM Network**.
+</details>
 
-***
+## Ajouter les OS aux VM :
+<details>
+<summary>Ajouter les OS aux VM :</summary>
 
-Pour continuez, nous allons désormais rajoutez les OS à chaque VM. Rendez-vous sur la page d'édition de la VM et scrollez jusqu'à trouver l'option _CD/DVD Drive 1_. 
+
+Pour continuer, nous allons désormais, rajoutez les OS à chaque VM. Rendez-vous sur la page d'édition de la VM et scrollez jusqu'à trouver l'option _CD/DVD Drive 1_. 
 
 ![Image26](https://github.com/Hellisse/Admin-Reseau/assets/92528653/6e0d81e8-420b-4571-862f-889062dfd4ad)
 
@@ -214,8 +237,13 @@ Pour continuez, nous allons désormais rajoutez les OS à chaque VM. Rendez-vous
 Sélectionnez le disque en question, vous devriez avoir ceci par la suite.
 
 ![Image29](https://github.com/Hellisse/Admin-Reseau/assets/92528653/47906eda-0c55-4b9b-8602-ec730161a585)
+</details>
 
-## Lançons les machines!
+
+## Configuration  OS :
+<details>
+<summary>Configuration des OS :</summary>
+
 
 Nous pouvons lancer la machine et cliquez sur la fenêtre du centOS.
 
@@ -258,8 +286,12 @@ Comme c’est le client, nous mettrons "client" pour "nom et prénom" ainsi que 
 ![Image37](https://github.com/Hellisse/Admin-Reseau/assets/92528653/ae48268c-1870-4b58-9ef8-fd1c36df99fd)
 
 Cliquez sur terminé, et attendez par la suite la fin de l'installation. Redémarrez une fois l'installation completé.
+</details>
 
-***
+## Configuration réseau sur les VM :
+<details>
+<summary>Configuration réseau sur les VM :</summary>
+
 
 Vous pouvez maintenant vous connectez avec l'utilisateur "client" et le mot de passe "Password_123".
 
@@ -289,24 +321,19 @@ Ensuite sélectionnez "Afficher" et mettez comme adresse après avoir cliquez su
 
 ***
 
-Pour cette étape, nous allons activer le réseau : 
-
-1. vi /etc/sysconfig/network-scripts/ifcfg-ens192.
-2. Appuyez sur "i".
-3. Changer la ligne "ONBOOT=no" par "ONBOOT=yes".
-4. Appuyez sur "echap" ensuite sur "wq" et appuyez sur "entrer".
-
-![Image43](https://github.com/Hellisse/Admin-Reseau/assets/92528653/3ba780ad-63a4-4b11-98ae-c17027187146)
-
-Vous devrez redémarrez la VM pour appliquez les changements (ou utiliser la commande `systemctl restart network`.)
+Vous devrez redémarrer la VM pour appliquer les changements (ou utiliser la commande `systemctl restart network`.)
 Vous devriez être capable de ping `1.1.1.1` via la commande `ping 1.1.1.1` :
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e0d1b571-329d-4820-8278-0a02baef4153)
+</details>
 
 
-***
+## Installation des packages :
+<details>
+<summary>Installation des packages :</summary>
 
-Nous allons maintenant installez quelques outils pour vérifier que tout fonctionnera sans problèmes.
+
+Nous allons maintenant, installez quelques outils pour vérifier que tout fonctionnera sans problèmes.
 
 Retourner dans les paramètres de la VM et mettez "VM Network" pour le _Network Adapter_.
 
@@ -324,8 +351,12 @@ Tapez les commandes suivantes :
 
 Faites _TOUTES_ ces mêmes étapes pour le Serveur avec comme adresse **192.168.20.1/24** et passerelle **192.168.248.2**.
 Á la différence que pour le serveur il faut la commande `yum install httpd` en plus qui nous permettra de créer un serveur web et que nous n'avons pas besoin de `yum install lynx`.
+</details>
 
-***
+## Configuration du routeur :
+<details>
+<summary>Configuration du routeur :</summary>
+
 
 On va maintenant ajouter le routage IP sur la VM router. Rendez-vous sur le VM du routeur et connectez, ensuite utilisez la commande `su`. Utilisez la commande `vi /etc/sysctl.conf` Appuyez sur **i** et ajouter la ligne `net.ipv4.ip_forward = 1`. Appuyez ensuite sur **echap** puis entrez "ws" et appuyez sur **entrer**
 
@@ -350,7 +381,12 @@ On va maintenant activer la NAT sur le Router et autoriser les requêtes HTTP. U
 - `iptables -t nat -A POSTROUTING -o ens192 -j MASQUERADE`
 - `firewall-cmd --zone=public --add-masquerade`
 - `firewall-cmd --reload`
+</details>
 
+
+## Configuration du serveur web :
+<details>
+<summary>Configuration du serveur web :</summary>
 Sur le serveur, il faut autoriser les requêtes vers le port 80 (HTTP), on va utiliser ces commandes :
 - `firewall-cmd --add-port=80/tcp --permanent`
 - `firewall-cmd --reload`
@@ -359,6 +395,7 @@ On va maintenant configurer le serveur HTTP via la commande `vi /etc/httpd/conf/
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7ee1c0f2-6d1e-4be0-855b-4b3fd64564f2)
 
 Le serveur web peut enfin démarrer via la commande `systemctl start httpd`
+</details>
 
 Une fois sur le client vous devriez être capable d'afficher la page web via la commande `curl http://192.168.20.1`
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f81dcd16-7655-4e8e-a7a5-fe4df2666478)
