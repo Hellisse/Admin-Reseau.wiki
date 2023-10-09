@@ -360,7 +360,8 @@ On va maintenant configurer le serveur HTTP via la commande `vi /etc/httpd/conf/
 
 Le serveur web peut enfin démarrer via la commande `systemctl start httpd`
 
-Une fois sur le client vous devriez être capable d'afficher la page web via la commande `lynk http://192.168.20.1`
+Une fois sur le client vous devriez être capable d'afficher la page web via la commande `curl http://192.168.20.1`
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f81dcd16-7655-4e8e-a7a5-fe4df2666478)
 
 
 
