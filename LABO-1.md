@@ -171,7 +171,7 @@ Répétez la même procedure pour la seconde machine virtuelle avec pour seul di
 ![Image17](https://github.com/Hellisse/Admin-Reseau/assets/92528653/df3c3901-2364-4a8d-8810-434edd5c5f6c)
 </details>
 
-## Configuration du  et du réseau :
+## Configuration du réseau :
 <details>
 <summary>Configuration du vswitch et du réseau :</summary>
 
