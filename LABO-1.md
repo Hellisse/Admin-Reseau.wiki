@@ -47,16 +47,33 @@ Après votre choix de mot de passe, un reboot de l'installation sera nécessaire
 
 ![Image5](https://github.com/Hellisse/Admin-Reseau/assets/92528653/b6a2682c-05e5-4686-a868-e1d182a6a837)
 
+Nous allons appuyez sur `f2` afin d'avoir accès au informations de l'hyperviseur. Connectez vous avez comme utilisateur *root* t mot de passe *Password_123*.
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/2f494e03-75c4-4fd5-94d2-68da58f963d5)
+
+Une fois sur le panel, rendez-vous dans "Configure Management Network" ensuite "IPV4 configuration"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/5f96a21f-b2ec-4df0-97a0-94c6823aa7c5)
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/500f949d-2b8a-463f-8114-1113ad4bd162)
+
+
+Et notez l'adresse IP que vous voyez pour "Default Gateway" on en aura besoin plus tard.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b3464b1c-9f84-4597-9895-5b7dac1c6ce2)
+
+
+
+
 ***
 
 Une adresse vous est normalement donnez sur la page du hosting, vous pouvez vous connectez à l'IP en question.
 
 Il se peut qu'une page vous confirmant que ce site est dangereux apparaissent, sélectionnez les paramètres avancés puis cliquez sur l'option pour accéder au site.
 
-Par la suite, vous devriez arrivé sur une page vous demandant le mot de passe initialisez sur l'interface du root (le fameux _password_123_) ainsi qu'un pseudo d'utilisateur.
+Par la suite, vous devriez arrivé sur une page vous demandant le mot de passe initialisez sur l'interface du root (le fameux _Password_123_) ainsi qu'un pseudo d'utilisateur.
 
 * User name : root
-* Password : password_123
+* Password : Password_123
 
 ![Image6](https://github.com/Hellisse/Admin-Reseau/assets/92528653/7be4e5a3-7a9b-4975-80f3-9c620dc627bc)
 
@@ -215,6 +232,10 @@ Vous devrez attendre un petit moment avant que cette fenêtre s'affiche.
 ![Image33](https://github.com/Hellisse/Admin-Reseau/assets/92528653/78c7294b-479d-412a-8192-b713e5c9cd71)
 
 Choisissez la langue que vous préférez, nous allons dans notre cas prendre "français belgique".
+Ensuite, il faut aller dans "Nom d'hôte et réseau" et activer Ethernet. Cliquez ensuite sur "Terminé"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b0fa8ddc-6275-4dac-9cff-617f895b0aec)
+
 
 ***
 
@@ -226,7 +247,7 @@ En attendant que tous cela s'installe, allez sur "Mot de passe administrateur".
 
 ![Image35](https://github.com/Hellisse/Admin-Reseau/assets/92528653/d7eb7857-f18e-43a9-894e-a02cb2308891)
 
-Définissez le même mot de passe que d'habitude (pour nous _password_123_) et cliquez ensuite sur "terminé".
+Définissez le même mot de passe que d'habitude (pour nous _Password_123_) et cliquez ensuite sur "terminé".
 
 Maintenant, sélectionnez la création d'utilisateur,
 
@@ -240,7 +261,7 @@ Cliquez sur terminé, et attendez par la suite la fin de l'installation. Redéma
 
 ***
 
-Vous pouvez maintenant vous connectez avec l'utilisateur "client" et le mot de passe "password_123".
+Vous pouvez maintenant vous connectez avec l'utilisateur "client" et le mot de passe "Password_123".
 
 ![Image38](https://github.com/Hellisse/Admin-Reseau/assets/92528653/0ad3ec5f-332f-4c2d-9b0e-413630c3c01d)
 
@@ -262,9 +283,9 @@ Allez dans la configuration **IPV4** et et sélectionnez "Manuel".
 
 ***
 
-Ensuite sélectionnez "Afficher" et mettez comme adresse après avoir cliquez sur "ajouter" **192.168.10.1/24**, comme passerelle **192.168.10.254** et comme serveur DNS **1.1.1.1**. Cliquez ensuite sur validé.
+Ensuite sélectionnez "Afficher" et mettez comme adresse après avoir cliquez sur "ajouter" **192.168.10.1/24**, comme celle que nous avions noté lors des premières étapes, donc pour moi **192.168.248.2** et comme serveur DNS **1.1.1.1**. Cliquez ensuite sur validé.
 
-![Image42](https://github.com/Hellisse/Admin-Reseau/assets/92528653/4e618919-d70b-4ccf-b263-a8566de4e5e5)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/95edaf85-5ac0-4adb-9f05-df74875f3737)
 
 ***
 
@@ -277,7 +298,11 @@ Pour cette étape, nous allons activer le réseau :
 
 ![Image43](https://github.com/Hellisse/Admin-Reseau/assets/92528653/3ba780ad-63a4-4b11-98ae-c17027187146)
 
-Vous devrez redémarrez la VM pour appliquez les changements.
+Vous devrez redémarrez la VM pour appliquez les changements (ou utiliser la commande `systemctl restart network`.)
+Vous devriez être capable de ping `1.1.1.1` via la commande `ping 1.1.1.1` :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e0d1b571-329d-4820-8278-0a02baef4153)
+
 
 ***
 
@@ -293,11 +318,20 @@ Tapez les commandes suivantes :
 
 > yum install net-tools
 
-> yum install bind-tool
+> yum install bind-utils
 
-Faites _TOUTES_ ces mêmes étapes pour le Serveur avec comme adresse **192.168.20.1/24** et passerelle **192.168.20.254**.
+> yum install lynx
+
+Faites _TOUTES_ ces mêmes étapes pour le Serveur avec comme adresse **192.168.20.1/24** et passerelle **192.168.248.2**.
+Á la différence que pour le serveur il faut la commande `yum install httpd` en plus qui nous permettra de créer un serveur web et que nous n'avons pas besoin de `yum install lynx`.
 
 ***
 
-On va maintenant ajouter le routage IP sur la VM router. Rendez-vous sur le VM du routeur
+On va maintenant ajouter le routage IP sur la VM router. Rendez-vous sur le VM du routeur et connectez, ensuite utilisez la commande `su`. Utilisez la commande `vi /etc/sysctl.conf` Appuyez sur **i** et ajouter la ligne `net.ipv4.ip_forward = 1`. Appuyez ensuite sur **echap** puis entrez "ws" et appuyez sur **entrer**
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/94e78ced-fcb2-45a1-a197-c483afc281af)
+
+Utilisez ensuite la commande `sysctl -p /etc/sysct.conf` et ensuite `service network restart`.
+
+
 
