@@ -68,6 +68,7 @@ Faites un clique droit et cliquez sur "*Start*".
 ## Configuration IP
 <details>
 <summary>Configuration IP</summary>
+
 On va maintenant attribuer une adresse IP statique. Cliquez sur "*Console*" pour ouvrir la console
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/10f5cd5d-1960-497a-af85-9acc2703fb49)
@@ -95,5 +96,31 @@ Sélectionnez, "*Set static IPV4 address and network configuration*". Changez au
 Appuyez ensuite sur `Enter` pour valider et puis sur `Echap` et sélectionner *yes* en appuyant sur `Y`.
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6b95db20-85c6-462a-a368-d6859953e99c)
+</details>
+
+
+## Modification du mot de passe
+<details>
+<summary>Modification du mot de passe</summary>
+
+Nous allons rester sur la console pour modifier le mot de passe. Appuyez sur `F2` pour vous connecter et ouvrir la configuration. Rappel le username est `root` et le mot de passe `Test1234!`. Sélectionner "*Configure password*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7cfb70e9-8e32-490c-b0f0-27654bb8423d)
+
+Dans "*Old password*" mettez `Test1234!`. Dans "*New Password*" mettez un nouveau mot de passe, personnellement, je vais mettre `Password_123`
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/61018258-f69b-4ab1-b334-51a31e32b1e0)
+
+Appuyez sur `Enter` pour valider et `Echap` pour vous déconnecter. 
+On va essayer si le mot de passe a bien été changé. Appuyez sur `F2` pour vous connectez et entrer comme username `root` et comme mot de passe votre nouveau mot de passe (*donc pour moi `Password_123`*). Vous devriez de nouveau voir le menu de configuration, vous pouvez encore vous déconnectez.
+</details>
+
+## Configuration réseau ESXi 
+<details>
+<summary>Configuration réseau ESXi</summary>
+
+Nous allons, maintenant, nous rendre à l'adresse [`https://172.31.201.50/`](https://172.31.201.50/). L'username sera `root` et le mot de passe `Test1234!`.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/98923589-d6f1-4375-9836-a368aa7e1a70)
 
 </details>
