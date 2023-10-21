@@ -143,7 +143,7 @@ Rendez-vous, maintenant, dans l'onglet "*VMkernel NICs*" et faites un clique dro
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4f9162e0-2253-43d2-987e-b6bb22874a08)
 
-Dérouler "*IPV4 settings*" et cocher "*Static*". Pour l'adresse, regarde encore dans l'adressage des groupes dans la colonne **ESX1 SAN IP** et pour le masque entrez `255.255.255.0`. Cliquez ensuite sur "*Save*".
+Déroulez "*IPV4 settings*" et cochez "*Static*". Pour l'adresse, regarde encore dans l'adressage des groupes dans la colonne **ESX1 SAN IP** et pour le masque entrez `255.255.255.0`. Cliquez ensuite sur "*Save*".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/61ad4cbd-fbaa-464b-a78b-6a7328467243)
 
