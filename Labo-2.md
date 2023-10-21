@@ -38,6 +38,11 @@ Il vous demandera un nom d'utilisateur et un mot de passe. Pour le nom d'utilisa
 La fenêtre devrait se fermer une fois que vous êtes connecté. Nous avons fini de configurer le VPN.
 </details>
 
+## Se connecter à ESXi :
+<details>
+<summary>Se connecter à ESXi</summary>
+Rendez-vous maintenant à l'adresse [`https://172.31.201.50/`](https://172.31.201.50/)
+</details>
 
 
 
