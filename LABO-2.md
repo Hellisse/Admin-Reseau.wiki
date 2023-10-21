@@ -119,8 +119,33 @@ On va essayer si le mot de passe a bien été changé. Appuyez sur `F2` pour vou
 <details>
 <summary>Configuration réseau ESXi</summary>
 
-Nous allons, maintenant, nous rendre à l'adresse [`https://172.31.201.50/`](https://172.31.201.50/). L'username sera `root` et le mot de passe `Test1234!`.
+Nous allons, maintenant, nous rendre à l'adresse [`https://172.31.201.10/`](https://172.31.201.10/) donc celle que vous avez configuré au point [Configuration IP](https://github.com/Hellisse/Admin-Reseau/wiki/LABO-2#configuration-ip) ou celle que vous pouvez voir à l'écran d'accueil.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/804a3655-5ad3-446f-891d-9e3162477291)
+
+L'username sera `root` et le mot de passe le nouveau mot de passe configuré au point précédent (*donc pour moi `Password_123`*).
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/98923589-d6f1-4375-9836-a368aa7e1a70)
+
+On va maintenant configurer le VLAN id. Cliquez maintenant sur le bouton de mise en réseau :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/071c9c13-8c29-4977-9d1b-0c8747555139)
+
+Faites un clique droit sur "*VM*" et cliquez sur "*Edit Settings*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/d34c9a7a-b6bd-4384-9559-bba318879551)
+ 
+Pour savoir l'id de votre VLAN, fiez-vous encore à l'adressage des groupes et regardez dans la colonne **VLAN**. Cliquez ensuite sur "*Save*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/45ffbbce-8d39-4efb-976b-9aa0035addfb)
+
+Rendez-vous, maintenant, dans l'onglet "*VMkernel NICs*" et faites un clique droit sur "*SAN*" puis "*Edit Settings*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4f9162e0-2253-43d2-987e-b6bb22874a08)
+
+Dérouler "*IPV4 settings*" et cocher "*Static*". Pour l'adresse, regarde encore dans l'adressage des groupes dans la colonne **ESX1 SAN IP** et pour le masque entrez `255.255.255.0`. Cliquez ensuite sur "*Save*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/61ad4cbd-fbaa-464b-a78b-6a7328467243)
+
 
 </details>
