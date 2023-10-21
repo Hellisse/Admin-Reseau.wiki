@@ -18,6 +18,7 @@ Maintenant que vous avons l'installateur du VPN, nous allons l'installer. Exécu
 ## Configurer le VPN
 <details>
 <summary>Configurer le VPN</summary>
+
 Une fois l'installation terminée, nous allons charger le fichier de configuration. Normalement, le VPN s'est lancée en arrière plan, on peut le configurer. Pour se faire, cliquez sur la flèche dans votre barre de tâches Windows et faites un clique droit sur l'icone d'ordinateur. Cliquez ensuite sur "*Configurer*" :
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/dab063af-20a4-448b-adb4-88583827a655)
