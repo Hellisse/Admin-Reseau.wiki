@@ -22,7 +22,6 @@ Une fois l'installation terminée, nous allons charger le fichier de configurati
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/dab063af-20a4-448b-adb4-88583827a655)
 
-
 Rendez-vous dans le panel "*Avancé*" et préciser le chemin vers le dossier où se trouve le fichier `.openvpn`.
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/0fd40d83-e9d1-4887-b008-3e5b35ff4911)
@@ -31,20 +30,26 @@ Retournez dans le panel de la barre des tâches et cliquez cette fois sur "*Conn
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/efb30a43-fb12-4267-85e2-2242c0661989)
 
-Il vous demandera un nom d'utilisateur et un mot de passe. Pour le nom d'utilisateur mettes votre matricule sous la forme `HE******` et fiez vous au fichier Excel pour savoir votre mot de passe. Cliquez ensuite sur "*OK*".
+Il vous demandera un nom d'utilisateur et un mot de passe. Pour le nom d'utilisateur mettez votre matricule sous la forme `HE******` et fiez-vous au fichier Excel pour savoir votre mot de passe. Cliquez ensuite sur "*OK*".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1711925b-043d-48e1-bd43-579e8e4ce674)
 
-La fenêtre devrait se fermer une fois que vous êtes connecté. Nous avons fini de configurer le VPN.
+La fenêtre devrait se fermer une fois que vous êtes connecté. Nous avons fini de configurer le VPN. Pour vérifier que la connexion fonctionne bien, rendez-vous maintenant à l'adresse [`https://172.31.201.50/`](https://172.31.201.50/). Vous devriez voir cette page :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/87b22a42-dcd2-4bb3-bb8f-59d50055738b)
 </details>
 
-## Se connecter à ESXi :
+
+## Prise en main ESXi 
 <details>
-<summary>Se connecter à ESXi</summary>
-Rendez-vous maintenant à l'adresse [`https://172.31.201.50/`](https://172.31.201.50/)
+<summary>Prise en main ESXi</summary>
+
+Nous allons maintenant nous rendre à l'adresse [`https://hyp-01.lssystem.be/`](https://hyp-01.lssystem.be/).
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4847c087-7887-4067-a26b-afb9273a22f8)
+
+Pour les identifiants, utilisez les mêmes que pour le VPN et sélectionner pour **Realm** "*labo*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/229c735a-28ef-4af0-93f4-4e2d646271b2)
+
 </details>
-
-
-
-
-
