@@ -52,4 +52,47 @@ Pour les identifiants, utilisez les mêmes que pour le VPN et sélectionner pour
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/229c735a-28ef-4af0-93f4-4e2d646271b2)
 
+Pour savoir quel hyperviseur vous appartient, fiez-vous à l'adressage des groupes et regardez la colonne **Proxmox-used**. Pour ma part, je prendrai le `hyp-01`.
+
+Déroulez maintenant les machines de l'hyperviseur et trouver la machine qui correspond à votre groupe sous la forme `4[id-groupe]1`. Pour ma part, je prendrai le `4101`. Pour savoir votre id de groupe, fiez-vous encore une fois à la feuille où vous avez trouver votre hyperviseur, mais regardez dans la colonne **Groupe ID**.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/49f1e925-7e2f-43d6-8a95-1e8e395be64c)
+
+Faites un clique droit et cliquez sur "*Start*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/cfbbef82-f9b8-4d8b-b60f-74b7446ebbb5)
+</details>
+
+
+## Configuration IP
+<details>
+<summary>Configuration IP</summary>
+On va maintenant attribuer une adresse IP statique. Cliquez sur "*Console*" pour ouvrir la console
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/10f5cd5d-1960-497a-af85-9acc2703fb49)
+
+Cette fenêtre devrait s'ouvrir :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b92dce95-122a-4d9d-a7ca-70d1bb59faa5)
+
+Appuyez sur `F2`, l'username est `root` et le mot de passe `Test1234!`
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/10d73e13-62cf-4624-a2d8-1780c0e60a7a)
+
+Rendez-vous dans "*Configure Managment Network*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/3e31dc5a-3283-46f0-949a-e20c96014b2f)
+
+Ensuite, "*IPV4 Configuration*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b55f1dbf-3701-4378-82ae-b5db3c82288a)
+
+Sélectionnez, "*Set static IPV4 address and network configuration*". Changez aussi "*IPv4 Address*" pour que ce soit la même que la colonne **ESX1 mgmt IP**. Et changez aussi "*Default gateway*" pour avoir la même adresse IP, mais en changeant le dernier octet par `254`.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b0aa3be2-169f-49d8-8e6f-1393f094d3fb)
+
+Appuyez ensuite sur `Enter` pour valider et puis sur `Echap` et sélectionner *yes* en appuyant sur `Y`.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6b95db20-85c6-462a-a368-d6859953e99c)
+
 </details>
