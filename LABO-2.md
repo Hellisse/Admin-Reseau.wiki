@@ -115,6 +115,35 @@ Appuyez sur `Enter` pour valider et `Echap` pour vous déconnecter.
 On va essayer si le mot de passe a bien été changé. Appuyez sur `F2` pour vous connectez et entrer comme username `root` et comme mot de passe votre nouveau mot de passe (*donc pour moi `Password_123`*). Vous devriez de nouveau voir le menu de configuration, vous pouvez encore vous déconnectez.
 </details>
 
+## Amélioration de la stabilité 
+<details>
+<summary>Amélioration de la stabilité</summary>
+
+Il se peut que durant les dernières manipulations vous ayez remarqué quelques problèmes de connexion/stabilité. Nous allons essayer de résoudre/diminuer ces problèmes.
+
+Rendez-vous à la page [`https://172.31.201.10`](https://172.31.201.10) et connectez-vous avec comme username `root` et votre mot de passe le nouveau que vous changé (*donc pour moi ce sera `Password_123`*). Une fois connecté, cliquez sur "*Manage*" :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/555d53d2-c5bb-4809-a282-899b1d554961)
+
+Ensuite, cliquez sur "*Services*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/136dda20-b008-4648-ac2d-48a6649d57bd)
+
+Ensuite, scrollez jusqu'à voir "*TSM-SSH*", cliquez dessus pour le sélectionner ensuite cliquer sur "*Start*" pour démarrer le service.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ecbd08aa-d604-4207-9eaf-35d46482a98f)
+
+Démarrez un invite de commande, tapez la commande `ssh [adresse-vm]`, donc chez moi ce sera `ssh 172.31.201.10`. Il vous posera la question "*The authenticity of host '172.31.201.10 (172.31.201.10)' can't be established.
+ECDSA key fingerprint is SHA256: `****`
+Are you sure you want to continue connecting (yes/no/[fingerprint])?*"
+Écrivez "*yes*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/132c4e80-3037-4740-a349-17e87e376fce)
+
+Il vous demander le mot de passe, écrivez donc votre nouveau mot de passe (*donc personnellement ce sera `Password_123`*).
+
+</details>
+
 ## Configuration réseau ESXi 
 <details>
 <summary>Configuration réseau ESXi</summary>
