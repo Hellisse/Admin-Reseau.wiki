@@ -1,6 +1,7 @@
 ## Installer le VPN
 <details>
 <summary>Installer le VPN</summary>
+
 La première étape est d'installer un VPN afin de pouvoir passer se connecter au réseau et passer le firewall. Ici nous prendrons [OpenVPN](https://openvpn.net/community-downloads/). Nous allons prendre la version qui convient à notre appareil, ici je vais prendre celle-ci :
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/11ebac41-d293-4a60-a1db-3a754763c97e)
