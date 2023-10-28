@@ -196,7 +196,7 @@ Dans "*CHAP Authentification*" définissez sur "*Use CHAP*". Déroulez "*CHAP Au
 
 Descendez jusqu'à "*Dynamic Target*" et cliquez sur "*Add dynamic target*" et mettez comme IP la `.1` du sous réseau de votre ESXI. Cliquez ensuite sur "*Save Configuration*".
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/63c3fb3a-2689-4cb7-9cf9-53943c693530)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/90ca23bc-620d-4478-b6bc-fe18d3ad527d)
 
 Rendez-vous, maintenant, dans l'onglet "*Datastores*" et cliquez sur "*New datastore*".
 
