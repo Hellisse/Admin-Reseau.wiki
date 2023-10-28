@@ -134,14 +134,16 @@ Ensuite, scrollez jusqu'à voir "*TSM-SSH*", cliquez dessus pour le sélectionne
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ecbd08aa-d604-4207-9eaf-35d46482a98f)
 
-Démarrez un invite de commande, tapez la commande `ssh [adresse-vm]`, donc chez moi ce sera `ssh 172.31.201.10`. Il vous posera la question "*The authenticity of host '172.31.201.10 (172.31.201.10)' can't be established.
-ECDSA key fingerprint is SHA256: `****`
-Are you sure you want to continue connecting (yes/no/[fingerprint])?*"
-Écrivez "*yes*"
+Démarrez un invite de commande, tapez la commande `ssh root@[adresse-vm]`, donc chez moi ce sera `ssh root@172.31.201.10`. Il vous demandera le mot de passe, écrivez donc votre nouveau mot de passe (*donc personnellement ce sera `Password_123`*).
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/132c4e80-3037-4740-a349-17e87e376fce)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e5f00ca4-ba63-4108-9a54-fd439cf47f4b)
 
-Il vous demander le mot de passe, écrivez donc votre nouveau mot de passe (*donc personnellement ce sera `Password_123`*).
+Tapez maintenant les commandes `esxcli system hostname set --host=[hostname]` et `esxcli iscsi adapter set -A vmhba64 -n iqn.1998-01.com.vmware:
+[hostname]:1013172761:64`. Remplacez *hostname* par le nom de votre machine, donc pour moi ce sera **esx101**. Utilisez la commande `exit` pour stopper la connexion ssh.
+
+De retour sur [`https://172.31.201.10/ui/#/host/manage/services`](https://172.31.201.10/ui/#/host/manage/services), refaites un clique droit sur "*TSM-SSH*" et appuyez sur "*Stop*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/17b73dd5-1a2f-4f04-a820-e3416e757d01)
 
 </details>
 
