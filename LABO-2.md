@@ -179,5 +179,28 @@ Déroulez "*IPV4 settings*" et cochez "*Static*". Pour l'adresse, regarde encore
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/61ad4cbd-fbaa-464b-a78b-6a7328467243)
 
-
 </details>
+
+
+## Configuration du stockage
+<details>
+<summary>Configuration du stockage</summary>
+
+Rendez-vous, maintenant, dans l'onglet "*Stockage*", ensuite "*Adapters*" et "*Softaware iSCI*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/42de91e1-9fa2-47ae-98ce-e7e9f179ba4a)
+
+Dans "*CHAP Authentification*" définissez sur "*Use CHAP*". Déroulez "*CHAP Authentification*". Pour le login, c'est l'ID de votre groupe (dans le "Adressage" c'est la colonne "*Group ID*"), entrez le mot de passe de votre choix.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/985d4848-abca-4e7b-b55f-2c3518cc9d7e)
+
+Descendez jusqu'à "*Dynamic Target*" et cliquez sur "*Add dynamic target*" et mettez comme IP la `.1` du sous réseau de votre ESXI. Cliquez ensuite sur "*Save Configuration*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/63c3fb3a-2689-4cb7-9cf9-53943c693530)
+
+Rendez-vous, maintenant, dans l'onglet "*Datastores*" et cliquez sur "*New datastore*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/fc468440-a495-460c-a730-bdc267f80655)
+
+
+
