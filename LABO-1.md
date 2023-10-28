@@ -12,7 +12,7 @@
 
 ## Configurer le superviseur sur VMware
 <details>
-<summary>Configurer le superviseur sur VMware :</summary>
+<summary>Configurer le superviseur sur VMware</summary>
 
 
 Une fois les contenus téléchargé, vous pouvez lancer VMWare (installez le si se n'est pas déjà fait) et allez dans l'onglet "File" pour créer une nouvelle machine virtuelle.
@@ -24,7 +24,7 @@ Activé l'installation custom et sélectionnez la dernière compatibilité du ha
 
 ***
 
-Suite à la selection, il vous sera demandé dans la page qui suit de sélectionnez une configuration. Nous allons donc ici prendre la deuxième option pour pouvoir intégré l'ISO VMVisor.
+Suite à la sélection, il vous sera demandé dans la page qui suit de sélectionnez une configuration. Nous allons donc ici prendre la deuxième option pour pouvoir intégré l'ISO VMVisor.
 
 Vous pouvez passez les prochaines interfaces jusqu'à arriver à celle demandant le nombre de processus et ces coeurs. Leurs nombres peuvent être choisi en fonction de vos circonstances mais pour ce tuto, nous utiliserons un processeur avec 2 coeurs.
 
@@ -40,7 +40,7 @@ Finalisez l'installation une fois que tous cela est fait.
 
 ## Configurer la machine ESXI
 <details>
-<summary>Configurer la machine ESXI :</summary>
+<summary>Configurer la machine ESXI</summary>
 
 
 ![Image3](https://github.com/Hellisse/Admin-Reseau/assets/92528653/029b5752-1804-4f23-8e53-976057d6e7a0)
@@ -71,7 +71,7 @@ Et notez l'adresse IP que vous voyez pour "Default Gateway" on en aura besoin pl
 </details>
 
 
-## Accéder au panel de l'hyperviseur :
+## Accéder au panel de l'hyperviseur
 <details>
 <summary>Accéder au panel de l'hyperviseur :</summary>
 
@@ -88,9 +88,9 @@ Par la suite, vous devriez arrivé sur une page vous demandant le mot de passe i
 </details>
 
 
-## Ajouter un espace de stockage :
+## Ajouter un espace de stockage
 <details>
-<summary>Ajouter un espace de stockage :</summary>
+<summary>Ajouter un espace de stockage</summary>
 
 
 Il reste une dernière chose à faire sur VMWare, il vous est demandé de d'abord fermer la machine virtuelle.
@@ -133,9 +133,9 @@ Nous pouvons désormais créer nos machines virtuelles.
 </details>
 
 
-## Créer les machines virtuelles :
+## Créer les machines virtuelles
 <details>
-<summary>Créer les machines virtuelles :</summary>
+<summary>Créer les machines virtuelles</summary>
 Ouvrez l'onglet "Virtual machines" et cliquez sur "create/register"
 
 ![Image13](https://github.com/Hellisse/Admin-Reseau/assets/92528653/ba874aac-8fce-4fea-a1e6-e80a7832d64f)
@@ -166,14 +166,14 @@ Nous n'allons touché à rien dans le panel "Customize settings", juste cliquez 
 
 ***
 
-Répétez la même procedure pour la seconde machine virtuelle avec pour seul différence son nom, vous l'appellerez ici "Centos-serveur".
+Répétez la même procédure pour la seconde machine virtuelle avec pour seul différence son nom, vous l'appellerez ici "Centos-serveur".
 
 ![Image17](https://github.com/Hellisse/Admin-Reseau/assets/92528653/df3c3901-2364-4a8d-8810-434edd5c5f6c)
 </details>
 
-## Configuration du réseau :
+## Configuration du réseau
 <details>
-<summary>Configuration du vswitch et du réseau :</summary>
+<summary>Configuration du vswitch et du réseau</summary>
 
 
 Configurons maintenant le **vswitch** pour le réseau.
@@ -217,9 +217,9 @@ Néanmoins, il est nécessaire pour le deuxième d’ajouter un nouveau _network
 Il faudra par la suite en ajouter un troisième avec comme valeur **VM Network**.
 </details>
 
-## Ajouter les OS aux VM :
+## Ajouter les OS aux VM
 <details>
-<summary>Ajouter les OS aux VM :</summary>
+<summary>Ajouter les OS aux VM</summary>
 
 
 Pour continuer, nous allons désormais, rajoutez les OS à chaque VM. Rendez-vous sur la page d'édition de la VM et scrollez jusqu'à trouver l'option _CD/DVD Drive 1_. 
@@ -240,9 +240,9 @@ Sélectionnez le disque en question, vous devriez avoir ceci par la suite.
 </details>
 
 
-## Configuration  OS :
+## Configuration  OS
 <details>
-<summary>Configuration des OS :</summary>
+<summary>Configuration des OS</summary>
 
 
 Nous pouvons lancer la machine et cliquez sur la fenêtre du centOS.
@@ -288,9 +288,9 @@ Comme c’est le client, nous mettrons "client" pour "nom et prénom" ainsi que 
 Cliquez sur terminé, et attendez par la suite la fin de l'installation. Redémarrez une fois l'installation completé.
 </details>
 
-## Configuration réseau sur les VM :
+## Configuration réseau sur les VM
 <details>
-<summary>Configuration réseau sur les VM :</summary>
+<summary>Configuration réseau sur les VM</summary>
 
 
 Vous pouvez maintenant vous connectez avec l'utilisateur "client" et le mot de passe "Password_123".
@@ -328,9 +328,9 @@ Vous devriez être capable de ping `1.1.1.1` via la commande `ping 1.1.1.1` :
 </details>
 
 
-## Installation des packages :
+## Installation des packages
 <details>
-<summary>Installation des packages :</summary>
+<summary>Installation des packages</summary>
 
 
 Nous allons maintenant, installez quelques outils pour vérifier que tout fonctionnera sans problèmes.
@@ -353,9 +353,9 @@ Faites _TOUTES_ ces mêmes étapes pour le Serveur avec comme adresse **192.168.
 Á la différence que pour le serveur il faut la commande `yum install httpd` en plus qui nous permettra de créer un serveur web et que nous n'avons pas besoin de `yum install lynx`.
 </details>
 
-## Configuration du routeur :
+## Configuration du routeur
 <details>
-<summary>Configuration du routeur :</summary>
+<summary>Configuration du routeur</summary>
 
 
 On va maintenant ajouter le routage IP sur la VM router. Rendez-vous sur le VM du routeur et connectez, ensuite utilisez la commande `su`. Utilisez la commande `vi /etc/sysctl.conf` Appuyez sur **i** et ajouter la ligne `net.ipv4.ip_forward = 1`. Appuyez ensuite sur **echap** puis entrez "ws" et appuyez sur **entrer**
@@ -384,9 +384,9 @@ On va maintenant activer la NAT sur le Router et autoriser les requêtes HTTP. U
 </details>
 
 
-## Configuration du serveur web :
+## Configuration du serveur web
 <details>
-<summary>Configuration du serveur web :</summary>
+<summary>Configuration du serveur web</summary>
 Sur le serveur, il faut autoriser les requêtes vers le port 80 (HTTP), on va utiliser ces commandes :
 - `firewall-cmd --add-port=80/tcp --permanent`
 - `firewall-cmd --reload`
@@ -397,9 +397,9 @@ On va maintenant configurer le serveur HTTP via la commande `vi /etc/httpd/conf/
 Le serveur web peut enfin démarrer via la commande `systemctl start httpd`
 </details>
 
-## Test sur le client :
+## Test sur le client
 <details>
-<summary>Test sur le client :</summary>
+<summary>Test sur le client</summary>
 
 
 Une fois sur le client vous devriez être capable d'afficher la page web via la commande `curl http://192.168.20.1`
