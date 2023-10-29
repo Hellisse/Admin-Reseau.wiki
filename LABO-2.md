@@ -271,4 +271,24 @@ Une petite fenêtre devrait apparaître, cliquez dessus
 <details>
 <summary>Configuration de la VMW Windows Server</summary>
 
+Une fois dans le menu, sélectionnez "*Boot Normally*" et appuyez sur "*Enter*". Cette fenêtre apparaît, appuyez vite sur n'importe quelle touche pour démarrer la machine.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/0334e88e-c0a1-4849-a2dc-dfdb2a2ffb28)
+
+Dans cette nouvelle fenêtre, changez le "*Time and currency format*" en "*Frechn (Belgium)*" et mettez le clavier de votre choix. Cliquez ensuite sur "*Next*" et "*Install Now*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/0cc8b178-91e4-4eaa-81ac-170544bd926f)
+
+Dans celle nouvelle fenêtre choisissez la version "*Standard de Windows Server*" avec l’option "*Desktop Experience*". Cliquez ensuite sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/57fd91aa-cc97-4b8e-b169-135c470894d0)
+
+Dans cette nouvelle fenêtre cochez la case pour accepter les conditions d'utilisations (n'oubliez pas de les lire 😉) et cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/32e026a5-f920-4ab1-b86f-1c9059e7281b)
+
+Sélectionnez la deuxième option pour une installation personnalisée. Et cliquez sur "*Next*". Attendez la fin de l'installation.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c6b43760-8753-48d8-88ae-124c4dd228d9)
+
 
