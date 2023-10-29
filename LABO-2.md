@@ -202,5 +202,59 @@ Rendez-vous, maintenant, dans l'onglet "*Datastores*" et cliquez sur "*New datas
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/fc468440-a495-460c-a730-bdc267f80655)
 
+Nommez le comme vous le voulez, il servira à contenir les VM. Assurez vous qu'il soit dans l'espace de stockage **TrueNAS**. Cliquez sur "*Next*".
 
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/3b2fcb0a-fc29-417f-b31e-a2fc3718c0af)
+
+Gardez les paramètres par défaut pour la section "*Select partioning option*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c1e8270f-2100-496c-b751-bb21034ecbe7)
+
+Cliquez ensuite sur "*Next*" et "*Finish*". Sur la fenêtre de prévention qui vous dit que tout l'espace disque est sur le point d'être effacé, cliquez sur "*Yes*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7b0b9349-3462-4e5b-9adf-341eda836cf7)
+</details>
+
+
+## Installation du serveur Windows
+<details>
+<summary>Installation du serveur Windows</summary>
+
+
+La prochaine étape est créé une machine virtuelle pour le serveur. Rendez-vous dans l'onglet "*Virtual Machine*" et faites "*Create VM*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/a462081f-b3cb-4344-9bec-57da450a6429)
+
+Dans l'onglet "*Select Creation Type*" sélectionnez "*Create a new virtual machine*", cliquez ensuite sur "*Next*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/97e6be4e-bb50-47d5-8f90-f999a3d02305)
+
+Pour le nom de la machine virtuelle, ce sera notre serveur windows, on peut donc la nommer **Windows Server**. "*Compatibility*", on n'y touche pas. Le "*Guest OS family*", on sélectionne "*Windows*" et "*Guest OS version*", on prendra "*Microsoft Windows Serveur 2022 (64-bit)*". Cliquez ensuite sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6588e0c0-88b7-4120-b704-8a0dd045d1a2)
+
+Dans l'onglet "*Select Storage*", sélectionnez le stockage que nous avons créé au point précédent. Cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/8bdab74e-2879-41e2-851b-2098a0875e7b)
+
+Dans l'onglet "*Customize Settings*". Nous changeront quelques paramètres :
+- CPU : 2
+- Memory : 2 GB
+- Hard disk 1 : 50 GB
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/01b7a204-1a7e-4563-8227-8e51b34d9ea3)
+
+Ensuite, scrollez jusqu'à "*CD/DVD Drive 1*" et dépliez le menu. Changez "*Host Device*" en "*Datastore ISO file*", cliquez ensuite sur "*Browse*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c936c582-02e4-4975-8116-b14b861b1002)
+
+Dans ce nouveau menu, cliquez sur "*ISO_HYP01*" et ensuite sur "*SERVER_EVAL_x64FRE_en-us.iso*" cliquez ensuite sur "*Select*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f066df9f-a632-444f-bb27-acbc20dc94a6)
+
+Une fois ce menu fermé, cliquez ensuite sur "*Next*" et ensuite sur "*Finish*".
+
+On va maintenant installer les **VMWare Tools**. Faites un cliquez droit sur votre nouvel VM, passez votre souris sur "*Guest OS*" et cliquez sur "*Install VMWare Tools*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1016d396-8d12-47c2-92a5-923081b005e0)
 
