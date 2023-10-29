@@ -287,8 +287,19 @@ Dans cette nouvelle fenêtre cochez la case pour accepter les conditions d'utili
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/32e026a5-f920-4ab1-b86f-1c9059e7281b)
 
-Sélectionnez la deuxième option pour une installation personnalisée. Et cliquez sur "*Next*". Attendez la fin de l'installation.
+Sélectionnez la deuxième option pour une installation personnalisée. Et cliquez sur "*Next*". Attendez la fin de l'installation. La machine devrait redémarrer après l'installation.
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c6b43760-8753-48d8-88ae-124c4dd228d9)
 
+Après le redémarrage, vous devez définir votre mot de passe. Cliquez ensuite sur "*Finish*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/39b8e456-7d86-4052-8de0-a4a22cbb89dc)
+
+Sur cette fenêtre appuyez sur `alt+ctrl+delete`. 
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c69a230c-9d86-4431-afa2-08bd7874d9ed)
+
+Mettez ensuite votre mot de passe définis précédemment. Une fois connecté, **Server Manager** devrait s'ouvrir.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4a0c76fb-da28-44bd-95b1-e617b2945c6e)
 
