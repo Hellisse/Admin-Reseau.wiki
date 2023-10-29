@@ -303,3 +303,21 @@ Mettez ensuite votre mot de passe définis précédemment. Une fois connecté, *
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4a0c76fb-da28-44bd-95b1-e617b2945c6e)
 
+Cliquez sur "*Configure this local server*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b934c10f-5b3d-474c-929c-de74313cedce)
+
+Cliquez sur "*IPv4 address assigned bu DHCP, IPv6 enabled*" afin de configurer l'IP du serveur.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/8367412d-ed17-43ca-a3a1-d662c0ab8eb4)
+
+Faites un clique droit sur "*Ethernet0*" et cliquez sur "*Properties*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f72d702d-0e76-4c2e-98c3-9e05bf8b313d)
+
+Cliquez sur "*Internet Protocol version 4 (TCP/IPv4)*" et cliquez sur "*Properties*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4727a8f9-7f13-474f-aa25-7dd2731ea149)
+
+Dans ce nouveau menu cochez "*Use the following IP address*". Pour configurer cette étape fiez vous à l'adressage des groupes à la colonne **VM subnet** afin d'avoir le subnet, pour l'adressage gérez comme vous voulez tant qu'il est dans ce subnet.
+
