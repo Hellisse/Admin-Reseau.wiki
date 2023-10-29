@@ -258,3 +258,17 @@ On va maintenant installer les **VMWare Tools**. Faites un cliquez droit sur vot
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1016d396-8d12-47c2-92a5-923081b005e0)
 
+Normalement, votre machine virtuelle devrait avoir démarré toute seule, dans le cas contraire cliquez dessus et appuyez sur "*Power on*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/8a3b6cfe-a890-4f26-aeeb-d3da027a342f)
+
+Une petite fenêtre devrait apparaître, cliquez dessus
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b2631c6f-81c5-485f-8e6c-6c4e5e7ec28f)
+</details>
+
+## Configuration de la VMW Windows Server
+<details>
+<summary>Configuration de la VMW Windows Server</summary>
+
+
