@@ -378,6 +378,18 @@ Pour l'onglet "*Deployment configuration*", cochez "*Add a new forest*" et dans 
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6654d366-24a8-425c-a031-72662b359a8e)
 
-Sur la fenêtre suivante, configurez un mot de passe et cliquez sur "*Next*". Cliquez aussi sur "*Next*" pour la fenêtre "*DNS Options*".
+Sur la fenêtre suivante, configurez un mot de passe et cliquez sur "*Next*". Cliquez aussi sur "*Next*" pour les fenêtre "*DNS Options*", "*Additional Options*", "*Paths*", "*Review Options*" et cliquez sur "*Install*" pour la fenêtre "*Prerequisites Check*". Le serveur devrait redémarré. 
+
+Après son redémarrage, connectez vous et ouvre l'invite de commande et tapez la commande `dcdiag`.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/a86867b5-6a35-49bb-8c4f-d91fe4cbc6a1)
+
+Votre serveur devrait avoir réussi quelques tests :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7d572f6f-18e8-4be3-917b-83e17d15dabc)
+
+Tapez cette fois la commande `dcdiag /test:DNS`, vous devriez avoir ce résultat :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c2d05af9-db44-49b4-9b6e-889c102f88bc)
 
 
