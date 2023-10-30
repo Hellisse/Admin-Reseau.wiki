@@ -319,5 +319,21 @@ Cliquez sur "*Internet Protocol version 4 (TCP/IPv4)*" et cliquez sur "*Properti
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4727a8f9-7f13-474f-aa25-7dd2731ea149)
 
-Dans ce nouveau menu cochez "*Use the following IP address*". Pour configurer cette étape fiez vous à l'adressage des groupes à la colonne **VM subnet** afin d'avoir le subnet, pour l'adressage gérez comme vous voulez tant qu'il est dans ce subnet.
+Dans ce nouveau menu cochez "*Use the following IP address*". Pour configurer cette étape fiez vous à l'adressage des groupes à la colonne **VM subnet** afin d'avoir le subnet, pour l'adressage gérez comme vous voulez tant qu'il est dans ce subnet. Il se trouve dans un réseau en `/24`, vous pouvez mettre donc `255.255.255.0` pour "*Subnet mask*".  Il sera son propre serveur DNS, donc pour la partie "*Prefered DNS Server*" vous pouvez remettre la même IP. Si vous le souhaitez vous pouvez mettre le DNS de Google (`8.8.8.8`) pour "*Alternate DNS server*". Cliquez ensuite sur "*OK*". Ensuite "*Close*" sur le fenêtre d'avant.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/9f9c2f80-2ecf-462e-b6bf-02940f0514a3)
+
+On va maintenant configurer le fuseau horaire. De retour sur cet écran, localisez "*Time zone*" et cliquez sur "*(UTC-08:00)*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b76d7ee9-7983-4de4-8861-6e86b7b509a7)
+
+Cliquez sur "*Change time zone ...*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f9405276-d6c1-4ad4-a554-d85fb823ccb7)
+
+Ouvrez le menu déroulant, localisez et cliquez sur "*(UTC+01:00) Brussels, Copenhagen, Madrid, Paris*". Cliquez ensuite sur "*Ok*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/d37abbe0-b453-4f56-9917-a0560120a5e1)
+
+
 
