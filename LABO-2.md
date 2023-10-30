@@ -361,10 +361,23 @@ Cochez les rôles suivants :
 - DHCP
 - File Sharing
 
-Une fenêtre s'ouvrira à chaque fois que vous cliquerez sur la case, cliquez à chaque fois sur "*Add feature*" Pour "*File and Storage Service*", appuyez sur le triangle pour dérouler les service et une deuxième fois pour "*File and iSCI Services*" et cochez "*File Server*"
+Une fenêtre s'ouvrira à chaque fois que vous cliquerez sur la case, cliquez à chaque fois sur "*Add feature*" Pour "*File and Storage Service*", appuyez sur le triangle pour dérouler les service et une deuxième fois pour "*File and iSCI Services*" et cochez "*File Server*".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7355386d-7323-424f-9756-94fd8181e2f5)
 
-Vous devriez avoir tout ça de coché :
+Vous devriez avoir tout ça de coché (*cliquez sur "Next" ensuite*) : 
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/243c166b-ad98-417d-b977-d247cfbef024)
+
+Pour les fenêtres "*Select Features*", "*Active Directory Domain Services*", "*DNS Server*" et "*DHCP Server*" cliquez toujours sur "*Next*". Et pour la fenêtre "*Confirmation*" cliquez sur "*Install*". 
+Une fois l'installation finie, on va promouvoir le serveur en tant que **Domain Controller**, cliquez sur le lien "*Promote this server to a domain controller*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/0eef4a70-ef60-4fdb-81cb-8e7a65ad181e)
+
+Pour l'onglet "*Deployment configuration*", cochez "*Add a new forest*" et dans "*Root domain name*", mettez un nom de domaine valide. Cliquez ensuite sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6654d366-24a8-425c-a031-72662b359a8e)
+
+Sur la fenêtre suivante, configurez un mot de passe et cliquez sur "*Next*". Cliquez aussi sur "*Next*" pour la fenêtre "*DNS Options*".
+
+
