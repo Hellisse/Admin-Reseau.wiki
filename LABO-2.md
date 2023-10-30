@@ -392,4 +392,32 @@ Tapez cette fois la commande `dcdiag /test:DNS`, vous devriez avoir ce résultat
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c2d05af9-db44-49b4-9b6e-889c102f88bc)
 
+Il est possible de désormais d'accéder aux consoles de vos services via l'application "*Server Manager*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e28cafc7-787f-4304-bebf-04fcbebc0c4d)
+</details>
+
+## Création des clients
+<details>
+<summary>Création des clients</summary>
+
+Retournez sur le menu des machines virtuelles sur et cliquez sur "*Create/Register a VM*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/11ef36af-c176-4317-b4ee-e829d97402bc)
+
+Cliquez sur "*Next*". Pour "*Guest OS family*", sélectionnez "*Linux*". Et "*Guest OS version*" mettez *"Ubuntu Linux (64-bit)*". Ne touchez pas à "*Compatibility*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/da2357cd-d956-4100-af9a-2a059c4a50fd)
+
+Pour le stockage, sélectionnez le même que la VM Windows Server.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4eb22992-4408-4e21-a804-92255b825468)
+
+Pour "*Customize Settings*", scrollez jusqu'à "*CD/DVD Drive 1*" et changez "*Host Device*" en "*Datastore ISO file*" et cliquez sur "*Browse*". Sélectionnez le stockage des ISOs, sélectionnez l'ISO d'ubuntu et cliquez sur "*Select*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/96965093-b8e4-4cb1-94aa-55abd4815a27)
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f3186c5f-28ec-429e-bec3-921384221ea9)
+
+Cliquez sur "*Next*" et ensuite sur "*Finish*".
 
