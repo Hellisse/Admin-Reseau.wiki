@@ -335,5 +335,36 @@ Ouvrez le menu déroulant, localisez et cliquez sur "*(UTC+01:00) Brussels, Cope
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/d37abbe0-b453-4f56-9917-a0560120a5e1)
 
+On va retourner sur le dashboard, cliquez sur "*Dashboard*".
 
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/9ea12681-7af4-4103-92e1-9edcd0de79fa)
 
+Cliquez ensuite sur "*Add roles and features*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6f9e043a-b92d-49fd-91b9-39680ba1a1dd)
+
+Cliquez ensuite sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6a0c3cf2-1484-478c-a9f0-aedcfc2f7fc5)
+
+Laissez cochée la première option et cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/11d31308-a476-423f-91b2-685d2e29f4c6)
+
+Laissez cochée  la première case et assurez vous que le serveur avec l'IP que vous avez définie soit sélectionné. Cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/da20a4ae-0d7f-4298-9939-336ada69f21a)
+
+Cochez les rôles suivants :
+- Active Directory Domain Service
+- DNS
+- DHCP
+- File Sharing
+
+Une fenêtre s'ouvrira à chaque fois que vous cliquerez sur la case, cliquez à chaque fois sur "*Add feature*" Pour "*File and Storage Service*", appuyez sur le triangle pour dérouler les service et une deuxième fois pour "*File and iSCI Services*" et cochez "*File Server*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7355386d-7323-424f-9756-94fd8181e2f5)
+
+Vous devriez avoir tout ça de coché :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/243c166b-ad98-417d-b977-d247cfbef024)
