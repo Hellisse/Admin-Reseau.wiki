@@ -451,4 +451,15 @@ Sélectionnez le stockage des VM et cliquez sur "*Next*".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/fb37aa64-c3ba-4903-bc17-dcdee0f05cf5)
 
+Définissez 2 GB de RAM ainsi que que 40GB d'espace de stockage
 
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/340488ae-e6d4-4394-bddd-991a48ce3ea4)
+
+Scrollez jusqu'à "*CD/DVD Drive 1*" et dépliez le menu. Changez "*Host Device*" par "*Datastore ISO file*" et cliquez sur "*Browse*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b45707fd-41dd-4fdd-8536-21da487bb9d0)
+
+Sélectionnez le datastore ISO et sélectionnez le fichier "*SERVER_EVAL_x64FRE_en-us.iso*" et cliquez sur "*Select*". Cliquez ensuite sur "*Next*", puis sur "*Finish*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/9c37317e-038f-46e5-9985-eba2e077bc89)
+</details>
