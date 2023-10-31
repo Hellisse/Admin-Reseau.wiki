@@ -419,5 +419,36 @@ Pour "*Customize Settings*", scrollez jusqu'à "*CD/DVD Drive 1*" et changez "*H
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f3186c5f-28ec-429e-bec3-921384221ea9)
 
-Cliquez sur "*Next*" et ensuite sur "*Finish*".
+Cliquez sur "*Next*" et ensuite sur "*Finish*". De retour sur le menu des VMs, sélectionnez la nouvelle VM et cliquez sur "*Power ON*". Cliquez ensuite sur le petit pingouin pour ouvir la VM en grand écran.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/38bc31f3-e854-4f65-9309-8f206aa438b6)
+
+Sélectionnez la langue et appuyez sur `Enter`
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1885bc1f-ca05-4ddf-899e-7de251e6a25b)
+
+Sélectionnez votre clavier et appuyez sur `Enter` une fois "*Terminé*" sélectionné.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/a9b29ef6-3a59-46bf-b21d-bbed85cb07db)
+
+Laissez coché "*Unbuntu Server*" et cliquez sur "*Terminé*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e6334d04-29e4-42cb-9a6f-d434dc98dc19)
+
+Éteignez la machine virtuelle via le bouton "*Power Off*". On va en créer une autre, cliquez sur "*Create/Register VM*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/13e13a40-244b-4452-b9da-363c99ea7705)
+
+Sélectionnez "*Create a new virtual machine*" et cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/73968c38-01ac-4550-b95f-785138bdd651)
+
+Pour "*Guest OS family*", sélectionnez "*Windows*". Pour "*Guest OS version*", sélectionnez "*Microsoft Windows Server 2022 (64-bit)*". Cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/be3c983d-4ffc-4729-bb1e-971ce148b6da)
+
+Sélectionnez le stockage des VM et cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/fb37aa64-c3ba-4903-bc17-dcdee0f05cf5)
+
 
