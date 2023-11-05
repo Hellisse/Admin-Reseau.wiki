@@ -466,7 +466,7 @@ Sélectionnez le datastore ISO et sélectionnez le fichier "*SERVER_EVAL_x64FRE_
 
 ## Questions complémentaires 
 
-**1.Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?**
+**1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?**
 <details>
 <summary>
 Une Organizational Unit (OU) est une composante essentielle d'un annuaire, particulièrement dans le contexte d'Active Directory de Microsoft. Il s'agit d'une structure organisationnelle qui permet de regrouper et de gérer des objets tels que des utilisateurs, des ordinateurs, des groupes, et d'autres ressources au sein d'un domaine ou d'une forêt Active Directory. Les OUs servent à organiser ces objets de manière logique en créant une hiérarchie qui simplifie leur gestion, que ce soit par service, département, emplacement géographique, ou tout autre critère pertinent. De plus, les OUs permettent de définir des stratégies de groupe (GPO) spécifiques pour les objets qu'elles contiennent.
@@ -474,13 +474,15 @@ Une Organizational Unit (OU) est une composante essentielle d'un annuaire, parti
 </details>
 
 
-**2.Qu’est-ce qu’une GPO? A quoi ça sert?**
+**2. Qu’est-ce qu’une GPO? A quoi ça sert?**
+<details>
 <summary>
 Une Group Policy Object (GPO) est un outil de gestion dans les environnements Windows. Elle permet de configurer des paramètres et des préférences de sécurité pour les utilisateurs et les ordinateurs qui font partie d'un domaine géré par Active Directory. Les GPO permettent de définir diverses règles, telles que des politiques de sécurité, des paramètres de gestion des mots de passe, des autorisations d'accès, des règles de pare-feu, des configurations pour le bureau à distance, et bien d'autres encore. L'objectif des GPO est de simplifier la gestion des systèmes en garantissant que tous les utilisateurs et ordinateurs suivent les mêmes règles et configurations, assurant ainsi une uniformité dans l'environnement informatique.
 </summary>
 </details>
 
 **3. A) Dans les User Groups, quelle est la différence entre un Security Group et un Distribution group? **
+<details>
 <summary>
 Il existe trois types de scopes pour les Security Groups dans Active Directory : Local, Global et Universal.
 
@@ -492,8 +494,8 @@ Universal Scope (Scope universel) : Les groupes de sécurité de scope universel
 
 </summary>
 </details>
-
 **3. B) Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?**
+<details>
 <summary>
 Le choix du type de groupe dépend de la portée des autorisations dont vous avez besoin et de la structure de votre organisation. En résumé, les groupes de scope local sont limités à un seul domaine, les groupes de scope global sont valables pour toute la forêt, et les groupes de scope universel s'étendent même au-delà de votre forêt, si nécessaire.
 </summary>
