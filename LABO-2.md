@@ -467,7 +467,7 @@ Sélectionnez le datastore ISO et sélectionnez le fichier "*SERVER_EVAL_x64FRE_
 ## Questions complémentaires 
 
 <details>
-<summary>**1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?**</summary>
+<summary><bold>Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?</summary>
 Une Organizational Unit (OU) est une composante essentielle d'un annuaire, particulièrement dans le contexte d'Active Directory de Microsoft. Il s'agit d'une structure organisationnelle qui permet de regrouper et de gérer des objets tels que des utilisateurs, des ordinateurs, des groupes, et d'autres ressources au sein d'un domaine ou d'une forêt Active Directory. Les OUs servent à organiser ces objets de manière logique en créant une hiérarchie qui simplifie leur gestion, que ce soit par service, département, emplacement géographique, ou tout autre critère pertinent. De plus, les OUs permettent de définir des stratégies de groupe (GPO) spécifiques pour les objets qu'elles contiennent.
 </details>
 <details>
