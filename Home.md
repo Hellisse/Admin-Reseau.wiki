@@ -1,11 +1,11 @@
 **Bienvenue sur ce wiki d'Admin-Réseau!**
 
-Vous pourrez retrouvez des informations sur les hyperviseurs et bien plus!
-Contributeurs :
-Maes Simon
-Ciamala Kombe Greg
-Meeus Dimitri
-Crabeels Gaëtan
+Vous pourrez retrouvez des informations sur les hyperviseurs et bien plus!<br>
+Contributeurs :<br>
+Maes Simon<br>
+Ciamala Kombe Greg<br>
+Meeus Dimitri<br>
+Crabeels Gaëtan<br>
 
 
 _Liens des labos_
