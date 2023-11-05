@@ -467,26 +467,18 @@ Sélectionnez le datastore ISO et sélectionnez le fichier "*SERVER_EVAL_x64FRE_
 ## Questions complémentaires 
 
 <details>
-**1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?**
-
-<summary>
+<summary>**1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?**</summary>
 Une Organizational Unit (OU) est une composante essentielle d'un annuaire, particulièrement dans le contexte d'Active Directory de Microsoft. Il s'agit d'une structure organisationnelle qui permet de regrouper et de gérer des objets tels que des utilisateurs, des ordinateurs, des groupes, et d'autres ressources au sein d'un domaine ou d'une forêt Active Directory. Les OUs servent à organiser ces objets de manière logique en créant une hiérarchie qui simplifie leur gestion, que ce soit par service, département, emplacement géographique, ou tout autre critère pertinent. De plus, les OUs permettent de définir des stratégies de groupe (GPO) spécifiques pour les objets qu'elles contiennent.
-</summary>
 </details>
-
-
 <details>
-**2. Qu’est-ce qu’une GPO? A quoi ça sert?**
-
-<summary>
+<summary>**2. Qu’est-ce qu’une GPO? A quoi ça sert?**</summary>
 Une Group Policy Object (GPO) est un outil de gestion dans les environnements Windows. Elle permet de configurer des paramètres et des préférences de sécurité pour les utilisateurs et les ordinateurs qui font partie d'un domaine géré par Active Directory. Les GPO permettent de définir diverses règles, telles que des politiques de sécurité, des paramètres de gestion des mots de passe, des autorisations d'accès, des règles de pare-feu, des configurations pour le bureau à distance, et bien d'autres encore. L'objectif des GPO est de simplifier la gestion des systèmes en garantissant que tous les utilisateurs et ordinateurs suivent les mêmes règles et configurations, assurant ainsi une uniformité dans l'environnement informatique.
-</summary>
 </details>
 
 <details>
-**3. A) Dans les User Groups, quelle est la différence entre un Security Group et un Distribution group?**
-
 <summary>
+**3. A) Dans les User Groups, quelle est la différence entre un Security Group et un Distribution group?**
+</summary>
 Il existe trois types de scopes pour les Security Groups dans Active Directory : Local, Global et Universal.
 
 Local Scope (Scope local) : Les groupes de sécurité de scope local sont destinés à un usage uniquement dans le domaine où ils ont été créés. Ils sont utiles pour gérer des autorisations locales sur des ressources spécifiques dans ce domaine particulier.
@@ -494,12 +486,10 @@ Local Scope (Scope local) : Les groupes de sécurité de scope local sont destin
 Global Scope (Scope global) : Les groupes de sécurité de scope global sont conçus pour gérer des autorisations à l'échelle de toute la forêt Active Directory. Ils peuvent être utilisés dans n'importe quel domaine au sein de cette forêt, ce qui les rend plus polyvalents.
 
 Universal Scope (Scope universel) : Les groupes de sécurité de scope universel sont encore plus étendus. Ils sont conçus pour gérer des autorisations à l'échelle de toute la forêt, quelle que soit la forêt à laquelle ils appartiennent. Ils peuvent être utilisés dans n'importe quel domaine de n'importe quelle forêt d'Active Directory.
-
-</summary>
 </details>
 <details>
-**3. B) Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?**
 <summary>
-Le choix du type de groupe dépend de la portée des autorisations dont vous avez besoin et de la structure de votre organisation. En résumé, les groupes de scope local sont limités à un seul domaine, les groupes de scope global sont valables pour toute la forêt, et les groupes de scope universel s'étendent même au-delà de votre forêt, si nécessaire.
+**3. B) Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope?**
 </summary>
+Le choix du type de groupe dépend de la portée des autorisations dont vous avez besoin et de la structure de votre organisation. En résumé, les groupes de scope local sont limités à un seul domaine, les groupes de scope global sont valables pour toute la forêt, et les groupes de scope universel s'étendent même au-delà de votre forêt, si nécessaire.
 </details>
