@@ -1,7 +1,7 @@
 **Bienvenue sur ce wiki d'Admin-Réseau!**
 
 Vous pourrez retrouvez des informations sur les hyperviseurs et bien plus!<br>
-Contributeurs :<br>
+**Contributeurs** :<br>
 Maes Simon<br>
 Ciamala Kombe Greg<br>
 Meeus Dimitri<br>
