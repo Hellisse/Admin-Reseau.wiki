@@ -75,7 +75,5 @@ Il devrait, maintenant, se trouver dans l'OU "*ordinateurs*".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/127c9c23-74f3-4884-832a-1f1fc232a942)
 
-Allez dans l'onglet "*utilisateurs*" et faites un clique droit sur l'utilisateur que vous avez créé, et appuyez sur "*Properties*".
-
 
 On va, maintenant, vérifier que nous pouvons nous connecter avec les infos administrateurs du serveur sur le poste client. Fermez la session (s'il y en une d'ouverte) sur le poste client
