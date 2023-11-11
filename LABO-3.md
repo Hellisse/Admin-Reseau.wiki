@@ -55,3 +55,27 @@ Dans le champ à côté de "*Start with*" écrivez "étudiants" et cliquez sur "
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/705c5767-f197-4e45-8089-9cb9613a0fd3)
 
+Dans la console du client, assurez vous que le serveur active directory soit son serveur DNS via la commande `ipconfig /all`.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/875bfb00-0b68-444d-a166-c28f9285358d)
+
+Sur le serveur de retour dans le menu ADUC (*Active Directory Users and Computers*). Allez dans l'onglet "*Domain controllers*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/29bad9c1-37bb-417d-a4ed-7af5cfe84678)
+
+Faites un "*glisser déposer*" avec l'ordinateur vers le groupe "*ordinateurs*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/39362b93-dd3f-4267-aeba-105815921cd4)
+
+Cliquez sur "*Yes*" après le "*glisser déposer*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/077e81c4-82f1-4a8d-888d-7d3bc47252e2)
+
+Il devrait, maintenant, se trouver dans l'OU "*ordinateurs*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/127c9c23-74f3-4884-832a-1f1fc232a942)
+
+Allez dans l'onglet "*utilisateurs*" et faites un clique droit sur l'utilisateur que vous avez créé, et appuyez sur "*Properties*".
+
+
+On va, maintenant, vérifier que nous pouvons nous connecter avec les infos administrateurs du serveur sur le poste client. Fermez la session (s'il y en une d'ouverte) sur le poste client
