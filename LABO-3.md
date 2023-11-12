@@ -1,3 +1,9 @@
+## Configuration serveur DHCP
+<details>
+<summary>Configuration serveur DHCP</summary>
+
+
+
 ## Gestion de l’AD avec la console ADUC
 <details>
 <summary>Gestion de l'AD avec la console ADUC</summary>
@@ -77,3 +83,4 @@ Il devrait, maintenant, se trouver dans l'OU "*ordinateurs*".
 
 
 On va, maintenant, vérifier que nous pouvons nous connecter avec les infos administrateurs du serveur sur le poste client. Fermez la session (s'il y en une d'ouverte) sur le poste client
+</details>
