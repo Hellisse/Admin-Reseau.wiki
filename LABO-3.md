@@ -2,7 +2,60 @@
 <details>
 <summary>Configuration serveur DHCP</summary>
 
+Commencez par aller dans l'onglet "*DHCP*" dans le panel "*Server Manager*".
 
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4e900f09-cd47-4c52-ba6a-cf4396a170fd)
+
+Faites un clique droit sur le nom de votre serveur et sélectionnez "*DHCP Manager*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/0d6bf703-19da-47b1-a04d-0b67e79ec726)
+
+Dépliez le nom de votre serveur et cliquez sur "*IPV4*", cliquez ensuite sur l'ordinateur vert nommé "*New Scope*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1549bd71-674b-4392-8d61-4fdf8fa7afe9)
+
+Dans le nouveau panel, cliquez sur "*Next*". On va, maintenant, nommé le scope et lui donner une description afin de l'identifier facilement. Il n'y aura qu'un donc le nom n'a pas vraiment d'importance. Une fois que vous l'avez nommé et donné une description, cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7fd8e050-4de0-4601-a17d-4feeb0dd5c34)
+
+On va, maintenant, configurer le pool dhcp : 
+- Start IP address : représente la première adresse IP du réseau pouvant être obtenue
+- End IP address : représente la dernière adresse IP obtenable.
+On commencera à l'iIP `.2` (*la `.1` étant celle du serveur*) et on ira jusque la `.254` (*la `.255` étant dédiée au broadcast*). 
+On se trouve dans le même réseau que le serveur, donc les 3 premiers octets seront les mêmes.
+Il faut définir le "*Subnet mask*" en `255.255.255.0`, le réseau étant un `/24`. Et le length, on le laissera par défaut. Cliquez ensuite sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/5b2389bf-2666-4f64-a4dd-83ce289a70ed)
+
+Pour le prochain panel, c'est la configuration des IP qui ne seront pas données. Dans notre cas, nous n'avons pas d'IP à ne pas donner, on peut donc cliquez sur "*Next*" sans rien configurer.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/3f6656e3-59da-451a-8304-fd51d1108378)
+
+Le prochain panel permet de configurer le nombre de jours qu'un appareil garde son IP, la valeur par défaut (*8 jours*) est tr!s bien. On peut cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/527f2b25-6cb3-408d-89ff-01de3fdb6296)
+
+Pour le prochain pane, laissez sélectionné "*Yes, I want t configure these option now*". Et cliquez sur "*Next*". C'est une option qui nous demande si l'on veut configurer le DNS ou encore la default gateway, dans notre cas, oui.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ee5e9a24-d7df-47ae-b931-07f3cf68c8e0)
+
+Ce panel nous permet de configurer la passerelle par défaut. Les 3 premiers octets sont les mêmes que ceux de votre serveur et le dernier est `.254`. Cliquez sur "*Add*" après avoir entré l'IP et cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1d0d294a-3dee-4bcf-93f1-a9e417979d28)
+
+Le nouveau panel vous permet de configurer le serveur DNS. On ne va pas toucher à "*Parent Domain*", par contre on va ajouter comme IP celle du serveur active directory (*donc la machine sur laquelle vous êtes*) qui fait aussi serveur DNS. Il est possible que l'IP soit déjà ajoutée. Vous ne devez alors rien faire que cliquer sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/8ff81954-fc20-4053-b3e5-60d730f17666)
+
+Le prochain panel permet de configurer le Wins Server, on n'en a pas besoin, on peut donc directement cliquez sur "*Next*". 
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e090cadf-16e7-4502-ad18-27ef35de2ff6)
+
+Le prochain pale nous propose d'activer le scope, pour qu'il soit fonctionnel il doit être activé. On va donc coché "*Yes, I want to activate this scope now*". Cliquez ensuite sur "*Finish*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c2f6a0bc-d704-4433-b0b5-52417addb6d4)
+
+</details>
 
 ## Gestion de l’AD avec la console ADUC
 <details>
