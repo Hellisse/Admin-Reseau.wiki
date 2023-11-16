@@ -21,7 +21,7 @@ Dans le nouveau panel, cliquez sur "*Next*". On va, maintenant, nommé le scope 
 On va, maintenant, configurer le pool dhcp : 
 - Start IP address : représente la première adresse IP du réseau pouvant être obtenue
 - End IP address : représente la dernière adresse IP obtenable.
-On commencera à l'iIP `.2` (*la `.1` étant celle du serveur*) et on ira jusque la `.254` (*la `.255` étant dédiée au broadcast*). 
+On commencera à l'iIP `.2` (*la `.1` étant celle du serveur*) et on ira jusque la `.253` (*la `.255` étant dédiée au broadcast et la `.254` à la default gateway*). 
 On se trouve dans le même réseau que le serveur, donc les 3 premiers octets seront les mêmes.
 Il faut définir le "*Subnet mask*" en `255.255.255.0`, le réseau étant un `/24`. Et le length, on le laissera par défaut. Cliquez ensuite sur "*Next*".
 
