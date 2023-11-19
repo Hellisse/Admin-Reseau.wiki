@@ -51,10 +51,61 @@ Le prochain panel permet de configurer le Wins Server, on n'en a pas besoin, on 
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e090cadf-16e7-4502-ad18-27ef35de2ff6)
 
-Le prochain pale nous propose d'activer le scope, pour qu'il soit fonctionnel il doit être activé. On va donc coché "*Yes, I want to activate this scope now*". Cliquez ensuite sur "*Finish*".
+Le prochain panel nous propose d'activer le scope, pour qu'il soit fonctionnel il doit être activé. On va donc coché "*Yes, I want to activate this scope now*". Cliquez ensuite sur "*Finish*".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c2f6a0bc-d704-4433-b0b5-52417addb6d4)
 
+De retour sur le panel, vous devriez voir ce message apparaître :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/02506012-93ff-47e8-a2e9-bd420f828d16)
+
+Cliquez sur "*More...*". Ensuite double-cliquez sur "*Complete DHCP configuration*". Cliquez ensuite sur "*Next*", sur "*Commit*" et sur "*Close*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6ca730d8-8de6-4518-8da8-bf7124828706)
+
+</details>
+
+## Configuration DHCP sur le client
+<details>
+<summary>Configuration DHCP sur le client</summary>
+Nous allons, maintenant, ajouter le client dans le domaine de l'active directory. Pour se faire, allumez la VM du client et connectez vous (*n'éteignez pas la VM serveur*). Avant tout, il faut être sûr que celui-ci obtienne bien une adresse IP via le serveur DHCP qu'est l'active directory, car il enverra des informations supplémentaires comme le DNS.
+
+Une fois sur le client, ouvrez le panel. Sélectionnez "*Local Server*" et double cliquez sur le lien à côté de "*Ethernet0*". Il est fort probable que vous n'ayez pas le même texte que moi sur le lien, si c'est le cas c'est que votre client n'est pas configuré pour recevoir une IP de manière automatique. C'est ce que nous allons faire.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/a0370a5e-96e4-45f2-a812-a8dfacc17ef7)
+
+Pour configurer l'interface (*ici Ethernet0*) qui va recevoir les informations via le serveur DHCP on va faire un clique droit dessus et sélectionnez "*Properties*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c3e95eee-81a3-40c5-b341-999fffb8303e)
+
+Dans ce nouveau panel on va sélectionner les options IPv4 aussi nommée "*Internet Protocol Version 4 (TCP/IPv4)*" et cliquez sur "*Properties*" pour les paramétrer.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e3f64f09-35f6-4435-b501-499bd89e838f)
+
+Sur le nouveau panel, il faut que les 2 options suivantes soient cochées :
+- "*Obtain an IP address automatically*" : afin d'obtenir les 3 informations décrites en dessous de manière automatique
+   - "*IP address*"
+   - "*Subnet Mask*"
+   - "*Default gateway*"
+- "*Obtain DNS server address automatically*" : afin d'avoir d'obtenir l'adresse IP du serveur DNS automatiquement.
+Quand les 2 options sont cochées, cliquez sur "*Ok*" et sur "*Close*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/66112990-5fe5-4658-9480-93b96f3ecb33)
+
+Afin de bien appliquer ces changements, on va redémarrer l'ordinateur. Une fois redémarré, ouvrez le terminal Windows en tapant `cmd` dans la barre de recherche.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/36fe9adb-b95d-4b26-a49e-d4ad35a5563d)
+
+Pour vérifier que nous avons bien récupérer les informations du serveur DHCP, on va taper la commande `ipconfig`. Vous devriez avoir ce résultat :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/bc933b7e-dbd3-40f8-8d47-fe7f9452624d)
+
+vérifiez les informations suivantes :
+- "*Connection-specific DNS Suffix*" : il devrait être défini comme à l'étape suivante :
+<details>
+<summary>Domain Name and DNS Servers (option parent domain)</summary>
+<img src="https://user-images.githubusercontent.com/67206102/283586053-8ff81954-fc20-4053-b3e5-60d730f17666.png"/>
+</details>
 </details>
 
 ## Gestion de l’AD avec la console ADUC
