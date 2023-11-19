@@ -43,9 +43,9 @@ Ce panel nous permet de configurer la passerelle par défaut. Les 3 premiers oct
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/8affbe77-babd-4a5f-94c7-fe5f7dc85c43)
 
-Le nouveau panel vous permet de configurer le serveur DNS. On ne va pas toucher à "*Parent Domain*", par contre on va ajouter comme IP celle du serveur active directory (*donc la machine sur laquelle vous êtes*) qui fait aussi serveur DNS. Il est possible que l'IP soit déjà ajoutée. Vous ne devez alors rien faire que cliquer sur "*Next*".
+Le nouveau panel vous permet de configurer le serveur DNS. On ne va pas toucher à "*Parent Domain*", par contre on va ajouter comme IP celle du serveur active directory (*donc la machine sur laquelle vous êtes*) qui fait aussi serveur DNS. Il est possible que l'IP soit déjà ajoutée. Vous ne devez alors rien faire que cliquer sur "*Next*". Cependant, il se peut qu'une autre soit mise (*qui termine par `.254`*) supprimez la absolument.
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/67806b3c-52a1-4f3a-adbb-c9aa4f6a49ef)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/064c9bf1-24be-4a48-8248-97052eea91f7)
 
 Le prochain panel permet de configurer le Wins Server, on n'en a pas besoin, on peut donc directement cliquez sur "*Next*". 
 
@@ -118,6 +118,17 @@ Pour cette étape, on va rester dans la VM client, on va maintenant ouvrir l'exp
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/995ddb28-95ec-497f-960d-7b86ae2d818f)
 
+Scrollez jusqu'à voir "*Rename this PC (advanced)*" et cliquez dessus.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6a28cc6b-5005-4395-8240-c6962010e904)
+
+Si vous le souhaitez, vous pouvez changer la description l'ordinateur, mais le plus important est de changer le domaine, via le bouton "*Change*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/05fe2915-0166-4ab3-a776-ba5e4b51d8f6)
+
+Encore une fois, si vous le souhaitez, vous pouvez changer le nom de l'ordinateur (*mais sachez ce que vous faites*), mais ce qui est important est son domaine. Cochez l'option "*Domain*" au lieu de l'option "*Workgroup*" qui était coché par défaut. Et écrivez le domaine de votre DHCP (*celui que vous voyiez lors de la commande `ipconfig`*). Cliquez ensuite sur "*Ok*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/37a29fd5-b80c-450d-a5a5-6278039cd085)
 
 </details>
 
