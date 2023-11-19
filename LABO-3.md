@@ -272,7 +272,12 @@ Déroulez les menus : "*Computer Configuration*" -> "*Policies*" -> "*Windows Se
       - Un caractères non-alphabétique.
 - Relax minimum password length limits : Définit si la taille minimum des mots de passes peut être étendue au delà des 14 caractères maximum.
 - Store passwords using reversible encryption : Définit si le stockage des mot de passe est chiffré.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6cbcb854-6aef-4d6d-94c8-af0dd1434392)
+
 </details>
+
+Activez les sécurités qui vous semblent correct et voilà vos comptes sécurisés.
 </details>
 
 ## Connexion à distance :
