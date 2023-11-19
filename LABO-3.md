@@ -229,13 +229,50 @@ Faites, maintenant, un clique droit sur le GPO nouvellement créé et sélection
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/12adf569-f704-449c-b669-51dff45ca26e)
 
-Dans le nouveau panel, déroulez les options suivantes : "*Computer Configuration*" -> "*Policies*" -> "*Administrative templates*" -> "*System*" -> "*Time services*" -> "*Time providers*" -> "*Configure NTP client*".
+Dans le nouveau panel, déroulez les options suivantes : "*Computer Configuration*" -> "*Policies*" -> "*Administrative templates*" -> "*System*" -> "*Time services*" -> "*Time providers*". Et faites un double clique sur "*Configure NTP client*".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6e8612ea-24cb-4be7-a234-9dcf92ac5849)
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4be6c6b3-305f-43b8-94b3-01eda5d95971)
 
+On va juste cocher "*enabled*" et cliquez sur "*Ok*".
 
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/25f64030-5828-4c17-90e9-bed19047627c)
+
+On va, maintenant, lié le GPO avec l'OU "*ordinateurs*". Retournez sur le panel "*Group Policy Management*" et faites un clique droit sur "*ordinateurs*" et sélectionnez "*Link an Existing GPO ...*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/570f0418-61bd-4b4b-ab99-0bcb53274b71)
+
+Dans le nouveau panel, vérifiez que le domaine soit toujours le bon. Sélectionnez le GPO "*groupes*" que nous venons de créer et cliquez sur "*Ok*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7ce9fb41-dd7b-427f-b1b1-fdb54d625faf)
+
+Maintenant, que le GPO est attribué aux bonnes OU, on va le configurer. Faites un clique droit dessus et sélectionnez "*edit*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f40222fa-80d1-4a5a-a9e6-4d431e1eda7b)
+
+Déroulez les menus : "*Computer Configuration*" -> "*Policies*" -> "*Windows Settings*" -> "*Security Settings*" -> "*Account Policies*". Et double cliquez sur "*Password Policy*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/bd1f8baf-c9a2-4447-98d0-16dff27ab726)
+
+<details>
+<summary>Vous avez les sécurités suivantes à appliquer à vos mot de passe :</summary>
+
+- Enforce password history : Définit le nombre de fois qu'un utilisateur dois changer de mot de passe avant de pouvoir remettre un mot de passe qu'il avait précédemment configuré.
+- Maximum password age : Définit le nombre de jours qu'un utilisateur peut garder le même mot de passe avant de devoir le changer.
+- Minimum password age : Définit le nombre de jours qu'un utilisateur doit garder son mot de passe avant de pouvoir le changer.
+- Minimum password length : Définit le nombre minimum de caractères du mot de passe.
+- Minimum password length audit : Définit la taille minimum du mot de passe avant que les alertes d'audits commencent.
+- Password must meet complexity requirements : Définit si le mot de passe doit contenir :
+   - 6 caractères,
+   - Contient des caractères d'au moins 3 catégories sur les 4 suivantes :
+      - Lettre en majuscule,
+      - Lettre en minuscule,
+      - Un des 10 chiffres,
+      - Un caractères non-alphabétique.
+- Relax minimum password length limits : Définit si la taille minimum des mots de passes peut être étendue au delà des 14 caractères maximum.
+- Store passwords using reversible encryption : Définit si le stockage des mot de passe est chiffré.
+</details>
 </details>
 
 ## Connexion à distance :
