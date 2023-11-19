@@ -207,3 +207,57 @@ Il vous demandera vos informations de connexion, mettez celles que vous mettez p
 
 Il est possible que une fois avoir cliquez sur "*Ok*" tous les panneaux se ferment. Retournez juste au menu "*Rename this PC (advanced)*" et des panneaux pour vous dire "*Welcome to the domain ..*" devraient apparaître, vous avez réussi, il ne reste plus qu'à redémarrer le pc pour appliquer les changements.
 </details>
+
+## Connexion à distance :
+<details>
+<summary>Connexion à distance</summary>
+
+On va, maintenant, faire en sorte que les VMs serveur et client soient accessible via la connexion à distance (*Remote Desktop*).
+On va commencer par le serveur, rendez-vous dans la barre de recherche windows et tapez "*Remote*". Vous devriez voir les options de "*Remote Desktop*", cliquez sur "*Remote desktop settings*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/5353730f-8724-4568-9152-89cca571c280)
+
+Mettez sur "*On*" l'option "*Enable remote desktop*". Un panneau s'ouvrira pour vous demander de confirmer, cliquez sur "*Confirm*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/5d657be9-4f5b-4b6e-b020-a48224f957fd)
+
+Sur votre vraie machine, ouvrez une application de remote desktop, personnellement je vais prendre celle par défaut de Windows.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/395fa1ba-1f3b-4a88-8011-d5ad0f3104bf)
+
+Une fois dans l'applicatio, assurez vous de pouvoir éditer le nom d'utilisateur. Sur l'application de Windows il faut cliquez sur "*Afficher les options*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b0627ee5-28d4-41d5-b3a6-8749c459e9da)
+
+Pour le champ ordinateur, vous avez 2 choix : 
+- le nom de l'ordinateur
+- l'adresse IP de l'ordinateur
+Personnellement, je prendrai l'adresse IP, car c'est avec elle qu'on manipule depuis le début, donc on la connait bien. 
+<details>
+<summary>Cependant, si vous voulez utilisez le nom de l'ordinateur, Windows vous aide en vous disant ce que vous devez marquer</summary>
+Retournez dans les paramètres de remote desktop (*où vous avez activé l'option*) et vous verrez ce texte en dessous de "*How to connect to this PC*" : "*Use this PAC name to connect from your remote device:*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/13bebe5e-836a-42c8-b8ae-b969b6f3c182)
+
+</details>
+De retour, sur l'application de remote desktop, sur le champ "*Nom d'utilisateur*" vous allez devoir utiliser que celui de votre session pour vous connecter au serveur. C'est le même que vous voyez sur cette page :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c9b6afca-be45-4341-a563-db704feffad5)
+
+Cliquez ensuite sur "*Connexion*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/250c0d52-c7e5-4145-b48f-84583ad90e3b)
+
+Il vous demandera un mot de passe, c'est encore une fois le même que celui dont vous avez besoin pour vous connectez à la session.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/d7dd5a47-3140-4b5f-a2f3-b61f40e10aa1)
+
+Cliquez ensuite sur "*Ok*". Un nouveau panneau pour vous prévenir que ce n'est pas possible d'avoir l'identité du serveur à distance, apparaîtra. Cliquez sur "*Ok*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b6ca7dc9-d721-43f5-8e06-240dfafe51d9)
+
+Vous voilà maintenant connecté à distance ! Répétez ces étapes pour le client et les 2 VM seront accessibles via le bureau à distance.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ca6de573-4df0-4a6d-86fe-400a88059106)
+
+</details>
