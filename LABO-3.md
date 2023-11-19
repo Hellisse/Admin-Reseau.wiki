@@ -208,6 +208,36 @@ Il vous demandera vos informations de connexion, mettez celles que vous mettez p
 Il est possible que une fois avoir cliquez sur "*Ok*" tous les panneaux se ferment. Retournez juste au menu "*Rename this PC (advanced)*" et des panneaux pour vous dire "*Welcome to the domain ..*" devraient apparaître, vous avez réussi, il ne reste plus qu'à redémarrer le pc pour appliquer les changements.
 </details>
 
+## Sécurisation des comptes
+<details>
+<summary>Sécurisation des comptes</summary>
+
+On va, maintenant, obliger les utilisateurs à avoir un mot de passe fort afin de sécuriser leur compte. 
+Rendez-vous sur le serveur et tapez dans la barre de recherche Windows "*gpmc.msc*" et sélectionnez le script.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/aa2aef9b-4460-4296-bb3d-6d437519fad0)
+
+Dans le nouveau pane, déroulez "*Forest <votre domaine>*" -> "*Domains*" -> "*<votre domaine>*", faites un clique droit sur "*groupes*" et sélectionnez "*Create a GPO in this domain, and link it here...*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/d7f7cde1-9bd7-4105-bc3e-9ee550a4b2d3)
+
+Vous devez, maintenant, nommer votre GPO, il concerne les groupes, donc on va le nommer "*groupes*". Il n'est pas nécessaire de changer l'option "*Source Starter GPO*". Cliquez ensuite sur "*Ok*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ce5c20a0-b7b2-40e6-a097-7d6889488f20)
+
+Faites, maintenant, un clique droit sur le GPO nouvellement créé et sélectionnez "*edit*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/12adf569-f704-449c-b669-51dff45ca26e)
+
+Dans le nouveau panel, déroulez les options suivantes : "*Computer Configuration*" -> "*Policies*" -> "*Administrative templates*" -> "*System*" -> "*Time services*" -> "*Time providers*" -> "*Configure NTP client*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6e8612ea-24cb-4be7-a234-9dcf92ac5849)
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4be6c6b3-305f-43b8-94b3-01eda5d95971)
+
+
+</details>
+
 ## Connexion à distance :
 <details>
 <summary>Connexion à distance</summary>
