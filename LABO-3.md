@@ -25,7 +25,7 @@ On commencera à l'iIP `.2` (*la `.1` étant celle du serveur*) et on ira jusque
 On se trouve dans le même réseau que le serveur, donc les 3 premiers octets seront les mêmes.
 Il faut définir le "*Subnet mask*" en `255.255.255.0`, le réseau étant un `/24`. Et le length, on le laissera par défaut. Cliquez ensuite sur "*Next*".
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/5b2389bf-2666-4f64-a4dd-83ce289a70ed)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/58d1a368-7555-47b5-8793-dce041094c18)
 
 Pour le prochain panel, c'est la configuration des IP qui ne seront pas données. Dans notre cas, nous n'avons pas d'IP à ne pas donner, on peut donc cliquez sur "*Next*" sans rien configurer.
 
@@ -41,11 +41,11 @@ Pour le prochain pane, laissez sélectionné "*Yes, I want t configure these opt
 
 Ce panel nous permet de configurer la passerelle par défaut. Les 3 premiers octets sont les mêmes que ceux de votre serveur et le dernier est `.254`. Cliquez sur "*Add*" après avoir entré l'IP et cliquez sur "*Next*".
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1d0d294a-3dee-4bcf-93f1-a9e417979d28)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/8affbe77-babd-4a5f-94c7-fe5f7dc85c43)
 
 Le nouveau panel vous permet de configurer le serveur DNS. On ne va pas toucher à "*Parent Domain*", par contre on va ajouter comme IP celle du serveur active directory (*donc la machine sur laquelle vous êtes*) qui fait aussi serveur DNS. Il est possible que l'IP soit déjà ajoutée. Vous ne devez alors rien faire que cliquer sur "*Next*".
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/8ff81954-fc20-4053-b3e5-60d730f17666)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/67806b3c-52a1-4f3a-adbb-c9aa4f6a49ef)
 
 Le prochain panel permet de configurer le Wins Server, on n'en a pas besoin, on peut donc directement cliquez sur "*Next*". 
 
@@ -106,6 +106,19 @@ vérifiez les informations suivantes :
 <summary>Domain Name and DNS Servers (option parent domain)</summary>
 <img src="https://user-images.githubusercontent.com/67206102/283586053-8ff81954-fc20-4053-b3e5-60d730f17666.png"/>
 </details>
+- "*IPv4 Address*" : le dernier octet ici n'est pas très intéressant (*sur mon screen le `.2`*), ce que nous voulons être sûr est qu'il ait bien les 3 même premiers octets que le serveur active directory (*pour vérifier, vous pouvez taper cette commande dans un terminal du serveur*).
+- "*Subnet Mask*" : le masque quant à lui devrait être toujours `255.255.255.0`, car nous nous trouvons dans un serveur en `/24`.
+- "*Default Gateway*" : les 3 mêmes premiers octets que le serveur et se terminant par `.254`.
+</details>
+
+## Ajout du client dans le domaine
+<details>
+<summary>Ajout du client dans le domaine</summary>
+Pour cette étape, on va rester dans la VM client, on va maintenant ouvrir l'explorateur de fichiers. Et faire un clique droit sur "*This PC*" et cliquez sur "*Properties*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/995ddb28-95ec-497f-960d-7b86ae2d818f)
+
+
 </details>
 
 ## Gestion de l’AD avec la console ADUC
