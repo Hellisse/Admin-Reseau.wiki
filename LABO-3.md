@@ -335,7 +335,7 @@ Vous voilà maintenant connecté à distance ! Répétez ces étapes pour le cli
 </details>
 <details>
 <summary>Scripting</summary>
-</details>
+
 **Script 1** : Ce script a pour but d'automatiser la création d'utilisateur dans l'AD
 **Code ** : 
 ```powershell
@@ -354,7 +354,6 @@ foreach ($user in $userData) {
     Write-Host "Les informations du compte utilisateur $username ont été mises à jour."
 }
 ```
-</details>
 <h1>Script 2</h1> : Ce script a pour but de désactiver automatiquement des comptes utilisateurs AD.
 **Code ** : 
 ```powershell
@@ -370,7 +369,6 @@ foreach ($user in $userData) {
     Write-Host "Le compte utilisateur $username a été désactivé."
 }
 ```
-</details>
 **Script 3** : Ce script a pour but de débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de
 tentatives de login erroné.
 **Code ** : 
@@ -386,7 +384,6 @@ if ((Get-ADUser -Filter {SamAccountName -eq $usernameToUnlock}).LockedOut) {
     Write-Host "Le compte utilisateur $usernameToUnlock n'est pas verrouillé."
 }
 ```
-</details>
 **Script 4** : Ce script a pour but de modifier automatiquement des informations sur des comptes utilisateurs
 **Code ** :
 ```powershell
