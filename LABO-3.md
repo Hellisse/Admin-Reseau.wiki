@@ -409,4 +409,37 @@ foreach ($user in $userData) {
     }
 }
 ```
+### Explication commune :
+
+1. **Chemin du CSV :** Le chemin du fichier CSV est défini pour indiquer l'emplacement du fichier contenant les informations nécessaires.
+
+   Source : Scripts 1-4, lignes avec `$csvPath = "chemin"`
+
+2. **Importation des données CSV :** Les données du fichier CSV sont importées dans une variable pour être traitées par le script.
+
+   Source : Scripts 1-4, lignes avec `$userData = Import-Csv $csvPath`
+
+3. **Boucle de traitement :** Une boucle est utilisée pour itérer à travers chaque ligne du fichier CSV, permettant le traitement de chaque ensemble d'informations.
+
+   Source : Scripts 1-4, lignes avec `foreach ($user in $userData) {...}`
+
+4. **Récupération des informations :** Les informations de chaque utilisateur sont extraites du fichier CSV pour être utilisées dans le script.
+
+   Source : Scripts 1-4, lignes avec `$username = $user.Username`, `$newFirstName = $user.NewFirstName`, etc.
+
+5. **Modification des informations dans l'AD :** Les informations du compte utilisateur dans Active Directory sont modifiées en fonction des données extraites du fichier CSV.
+
+   Source : Scripts 1, 4, lignes avec `Set-ADUser -Identity $username -GivenName $newFirstName -Surname $newLastName -EmailAddress $newEmail`
+
+6. **Affichage du message :** Un message est affiché pour indiquer le résultat de l'opération, que ce soit une modification d'informations, une désactivation de compte, un déblocage, ou autre.
+
+   Source : Scripts 1-4, lignes avec `Write-Host "Les informations du compte utilisateur $username ont été mises à jour."`
+
+7. **Vérification de l'existence :** Avant de modifier les informations, le script vérifie si l'utilisateur existe déjà dans Active Directory.
+
+   Source : Scripts 4, lignes avec `$existingUser = Get-ADUser -Filter {SamAccountName -eq $username}`
+
+8. **Affichage du message si l'utilisateur n'est pas trouvé :** Si l'utilisateur n'est pas trouvé dans Active Directory, un message spécifique est affiché.
+
+   Source : Script 4, lignes avec `Write-Host "Le compte utilisateur $username n'a pas été trouvé dans Active Directory."`
 </details>
