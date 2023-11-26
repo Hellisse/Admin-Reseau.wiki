@@ -333,3 +333,81 @@ Vous voilà maintenant connecté à distance ! Répétez ces étapes pour le cli
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ca6de573-4df0-4a6d-86fe-400a88059106)
 
 </details>
+<details>
+<summary>Scripting</summary>
+</details>
+**Script 1** : Ce script a pour but d'automatiser la création d'utilisateur dans l'AD
+**Code ** : 
+```powershell
+$csvPath = "chemin"
+$userData = Import-Csv $csvPath
+
+foreach ($user in $userData) {
+
+    $username = $user.Username
+    $newFirstName = $user.NewFirstName
+    $newLastName = $user.NewLastName
+    $newEmail = $user.NewEmail
+
+    Set-ADUser -Identity $username -GivenName $newFirstName -Surname $newLastName -EmailAddress $newEmail
+
+    Write-Host "Les informations du compte utilisateur $username ont été mises à jour."
+}
+```
+</details>
+**Script 2** : Ce script a pour but de désactiver automatiquement des comptes utilisateurs AD.
+**Code ** : 
+```powershell
+
+$csvPath = "chemin"
+$userData = Import-Csv $csvPath
+
+foreach ($user in $userData) {
+
+    $username = $user.Username
+    Disable-ADAccount -Identity $username
+
+    Write-Host "Le compte utilisateur $username a été désactivé."
+}
+```
+</details>
+**Script 3** : Ce script a pour but de débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de
+tentatives de login erroné.
+**Code ** : 
+```powershell
+
+$usernameToUnlock = Read-Host "Entrez le nom d'utilisateur à débloquer"
+
+if ((Get-ADUser -Filter {SamAccountName -eq $usernameToUnlock}).LockedOut) {
+    Unlock-ADAccount -Identity $usernameToUnlock
+
+    Write-Host "Le compte utilisateur $usernameToUnlock a été débloqué."
+} else {
+    Write-Host "Le compte utilisateur $usernameToUnlock n'est pas verrouillé."
+}
+```
+</details>
+**Script 4** : Ce script a pour but de modifier automatiquement des informations sur des comptes utilisateurs
+**Code ** :
+```powershell
+
+$csvPath = "chemin"
+$userData = Import-Csv $csvPath
+
+foreach ($user in $userData) {
+    $username = $user.Username
+    $newFirstName = $user.NewFirstName
+    $newLastName = $user.NewLastName
+    $newEmail = $user.NewEmail
+
+    $existingUser = Get-ADUser -Filter {SamAccountName -eq $username}
+
+    if ($existingUser) {
+        Set-ADUser -Identity $username -GivenName $newFirstName -Surname $newLastName -EmailAddress $newEmail
+        Write-Host "Les informations du compte utilisateur $username ont été mises à jour."
+    } else {
+        Write-Host "Le compte utilisateur $username n'a pas été trouvé dans Active Directory."
+    }
+}
+```
+</details>
