@@ -333,6 +333,7 @@ Vous voilà maintenant connecté à distance ! Répétez ces étapes pour le cli
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ca6de573-4df0-4a6d-86fe-400a88059106)
 
 </details>
+
 <details>
 <summary>Scripting</summary>
 
@@ -354,7 +355,7 @@ foreach ($user in $userData) {
     Write-Host "Les informations du compte utilisateur $username ont été mises à jour."
 }
 ```
-**Script 2 **: Ce script a pour but de désactiver automatiquement des comptes utilisateurs AD.<br>
+**Script 2** : Ce script a pour but de désactiver automatiquement des comptes utilisateurs AD.<br>
 **Code** : 
 ```powershell
 
