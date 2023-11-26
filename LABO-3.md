@@ -333,7 +333,8 @@ Vous voilà maintenant connecté à distance ! Répétez ces étapes pour le cli
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ca6de573-4df0-4a6d-86fe-400a88059106)
 
 </details>
-##Scripting :
+
+## Scripting :
 <details>
 <summary>Explication des scripts utilisés</summary>
 
