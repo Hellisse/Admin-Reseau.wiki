@@ -355,7 +355,7 @@ foreach ($user in $userData) {
 }
 ```
 </details>
-**Script 2** : Ce script a pour but de désactiver automatiquement des comptes utilisateurs AD.
+<h1>Script 2</h1> : Ce script a pour but de désactiver automatiquement des comptes utilisateurs AD.
 **Code ** : 
 ```powershell
 
