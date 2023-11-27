@@ -369,7 +369,7 @@ Write-Host "Les utilisateurs ont été créés avec succès."
 **Code** : 
 ```powershell
 
-$csvPath = "chemin"
+$csvPath = "C:\CSV\disable_users.csv"
 $userData = Import-Csv $csvPath
 
 foreach ($user in $userData) {
@@ -399,7 +399,7 @@ if ((Get-ADUser -Filter {SamAccountName -eq $usernameToUnlock}).LockedOut) {
 **Code** :
 ```powershell
 
-$csvPath = "chemin"
+$csvPath = "C:\CSV\unbock.users.cvs"
 $userData = Import-Csv $csvPath
 
 foreach ($user in $userData) {
