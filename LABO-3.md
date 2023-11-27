@@ -399,7 +399,7 @@ if ((Get-ADUser -Filter {SamAccountName -eq $usernameToUnlock}).LockedOut) {
 **Code** :
 ```powershell
 
-$csvPath = "C:\CSV\unbock.users.cvs"
+$csvPath = "C:\CSV\unbock_users.cvs"
 $userData = Import-Csv $csvPath
 
 foreach ($user in $userData) {
