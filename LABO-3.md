@@ -341,7 +341,7 @@ Vous voilà maintenant connecté à distance ! Répétez ces étapes pour le cli
 **Script 1** : Ce script a pour but d'automatiser la création d'utilisateur dans l'AD<br>
 **Code** : 
 ```powershell
-$utilisateurs = Import-Csv -Path "C:\CSV\users.csv"
+$utilisateurs = Import-Csv -Path "C:\CSV\create_users.csv"
 $domain = "3TL2-1.lab"
 
 foreach ($utilisateur in $utilisateurs) {
