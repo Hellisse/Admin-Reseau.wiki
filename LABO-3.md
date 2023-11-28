@@ -338,7 +338,13 @@ Vous voilà maintenant connecté à distance ! Répétez ces étapes pour le cli
 <details>
 <summary>Explication des scripts utilisés</summary>
 
-**Script 1** : Ce script a pour but d'automatiser la création d'utilisateur dans l'AD<br>
+### Liste des scripts
+<details>
+<summary>Liste des scripts</summary>
+
+<details>
+<summary>Script 1 : Ce script a pour but d'automatiser la création d'utilisateur dans l'AD</summary>
+
 **Code** : 
 ```powershell
 $utilisateurs = Import-Csv -Path "C:\CSV\create_users.csv"
@@ -365,7 +371,11 @@ foreach ($utilisateur in $utilisateurs) {
 
 Write-Host "Les utilisateurs ont été créés avec succès."
 ```
-**Script 2** : Ce script a pour but de désactiver automatiquement des comptes utilisateurs AD.<br>
+</details>
+
+<details>
+<summary>Script 2 : Ce script a pour but de désactiver automatiquement des comptes utilisateurs AD</summary>
+
 **Code** : 
 ```powershell
 
@@ -380,8 +390,12 @@ foreach ($user in $userData) {
     Write-Host "Le compte utilisateur $username a été désactivé."
 }
 ```
-**Script 3** : Ce script a pour but de débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de
-tentatives de login erroné.<br>
+</details>
+
+<details>
+<summary>Script 3 : Ce script a pour but de débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de
+tentatives de login erroné.</summary>
+
 **Code** : 
 ```powershell
 
@@ -395,7 +409,11 @@ if ((Get-ADUser -Filter {SamAccountName -eq $usernameToUnlock}).LockedOut) {
     Write-Host "Le compte utilisateur $usernameToUnlock n'est pas verrouillé."
 }
 ```
-**Script 4** : Ce script a pour but de modifier automatiquement des informations sur des comptes utilisateurs <br>
+</details>
+
+<details>
+<summary>Script 4 : Ce script a pour but de modifier automatiquement des informations sur des comptes utilisateurs</summary>
+
 **Code** :
 ```powershell
 
@@ -418,7 +436,12 @@ foreach ($user in $userData) {
     }
 }
 ```
+</details>
+</details>
+
 ### Explication commune :
+<details>
+<summary>Explication communes</summary>
 
 1. **Chemin du CSV :** Le chemin du fichier CSV est défini pour indiquer l'emplacement du fichier contenant les informations nécessaires.
 
@@ -451,4 +474,12 @@ foreach ($user in $userData) {
 8. **Affichage du message si l'utilisateur n'est pas trouvé :** Si l'utilisateur n'est pas trouvé dans Active Directory, un message spécifique est affiché.
 
    Source : Script 4, lignes avec `Write-Host "Le compte utilisateur $username n'a pas été trouvé dans Active Directory."`
+</details>
+</details>
+
+## Création des tâches :
+<details>
+<summary>Création des tâches</summary>
+
+On va, maintenant, créer des tâches et les lier aux scripts créer au point précédent
 </details>
