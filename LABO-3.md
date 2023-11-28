@@ -494,5 +494,13 @@ Donnez un nom à votre tâche à l'emplacement "*Name*" et une description à l'
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/40c8ddf7-fc74-4a76-a800-e68d8529057f)
 
+Laissez sélectionner "*Daily*" afin que la tâche s'exécute à chaque jour et cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/90f98c70-2c85-4c18-bbe6-e5dfa447a65e)
+
+Laissez les valeurs par défaut afin que l'évènement se produise bien une fois chaque jours à l'heure spécifiée. Cliquez sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/8632182b-bb7f-4e09-8c58-871f7879c3a3)
+
 
 </details>
