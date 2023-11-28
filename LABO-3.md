@@ -481,5 +481,18 @@ foreach ($user in $userData) {
 <details>
 <summary>Création des tâches</summary>
 
-On va, maintenant, créer des tâches et les lier aux scripts créer au point précédent
+On va, maintenant, créer des tâches et les lier aux scripts créer au point précédent.
+Rendez vous sur le serveur et tapez dans la barre de recherche et tapez "*Task Scheduler*". Cliquez dessus.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/830fb29f-0030-4080-b9a6-88a41fa09cbc)
+
+Cliquez sur "*Create basic task*" afin de créer une nouvelle tâche.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f507ec7b-58a0-46cf-bf1a-d7d0788d068e)
+
+Donnez un nom à votre tâche à l'emplacement "*Name*" et une description à l'emplacement "*Description*". Cliquez ensuite sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/40c8ddf7-fc74-4a76-a800-e68d8529057f)
+
+
 </details>
