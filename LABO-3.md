@@ -502,5 +502,17 @@ Laissez les valeurs par défaut afin que l'évènement se produise bien une fois
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/8632182b-bb7f-4e09-8c58-871f7879c3a3)
 
+Laissez cocher l'option "*Start a program*", ici notre programme sera notre script. Cliquez sur "*Next*".
 
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/445f562c-bf10-4c82-a2a1-3c81e2daa295)
+
+Cliquez sur "*Browse*" pour aller chercher le chemin vers le script adéquat, nous n'allons pas utiliser les autres champs. Cliquez ensuite sur "*Next*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/630dbacb-a792-45ff-95ef-a39f1f413ee7)
+
+Le dernier panel nous permet de visualiser l'ensemble des paramètres, si tout est bon, cliquez sur "*Finish*". 
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/90e9be0e-52e9-49ea-8534-ad15dff4bd68)
+
+Faites de même pour les autres scripts.
 </details>
