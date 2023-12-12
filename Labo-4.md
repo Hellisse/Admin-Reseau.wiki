@@ -14,7 +14,7 @@ On va maintenant créer un nouveau groupe de sécurité afin de grouper les util
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/7d5a010d-966d-4f37-8127-d63f18fca7ba)
 
-On va nommer ce groupe "**HR**", car on imagine que c'est ce département qui devra créer/supprimer des utilisateurs. Cliquez sur "*Ok*", on a pas besoin de modifier les autres options.
+On va nommer ce groupe "**HR**", car on imagine que c'est ce département qui devra créer/supprimer des utilisateurs. Cliquez sur "*Ok*", on a pas besoin de modifier les autres options (*assurez vous que "sécurity" soit bien coché*).
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c8bdd158-22b8-4d59-bca3-2747cfdf6bed)
 
@@ -26,4 +26,19 @@ Dans le nouveau panel, dans le champ entrez "*HR*", par mesure de sécurité, cl
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/76f8c1c6-d6e5-4dc9-bcbe-4f169a40a94a)
 
+Rendez-vous maintenant dans l'explorateur de fichier et créer un dossier. Ce sera là notre dossier partagé, créez donc où bon vous semble et nommez le comme vous voulez aussi. De mon côté, je vais le créer dans `C:\` sous le nom `HR-Shared`.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1a92c8ce-7db9-4756-896c-b263ff4d54db)
+
+On va maintenant activer le partage. Faites un clique droit sur votre nouveau dossier et cliquez sur "*Properties*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b7505860-8156-4c97-89ea-9e12a56f5994)
+
+Dans ce nouveau menu, allez dans l'onglet "*Share*" et cliquez sur le bouton "*Share*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/5e038a43-b47f-4d27-a084-f7de0f467e3c)
+
+Le nouveau panel vous permet d'ajouter des permissions lectures/écritures à des utilisateurs ou des groupes. C'est parfait, c'est ce que nous voulons. Tapez le nom du groupe des RH (*donc "HR"*) et cliquez sur "*Add*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f22d80ad-ec4e-4172-8523-a66e880f1169)
 
