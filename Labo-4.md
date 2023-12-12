@@ -75,6 +75,15 @@ Il devrait maintenant se trouver dans l'OU lorsque vous cliquez dessus.
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/9764cc6e-ce32-426c-9606-9f141b392fbc)
 
+On va aussi ajouter l'utilisateur dont nous voulons donner l'accès au disque réseau. Il faudra faire de même pour tous les utilisateurs à qui vous voulez donner accès à la ressources, car il n'est pas possible de directement donner accès à une GPO à un groupe, elle ne peut être appliquée qu'à des utilisateurs/ordinateurs.
+Allez dans l'onget "*Users*" et repérez l'utilisateur à qui vous voulez donner l'accès. Faites un clique droit dessus et et cliquez sur "*Move ...*"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/14b7bd9e-81f8-46e6-9a73-03bb17830b34)
+
+Sélectionner l'OU "*HR-OU*" et cliquez sur "*Ok*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/a26b7774-cf3f-42b4-a52f-49c0a05b14ce)
+
 On peut maintenant fermer ce menu et retournez sur le server manager. On va créer la GPO pour créer automatiquement le disque réseau.
 Cliquez sur "*Tools*" et ensuite sur "*Group Policy Management*".
 
@@ -110,25 +119,19 @@ Cliquez sur "**Apply*" et allez dans l'onglet "*Common*".
 Cochez les 2 options suivantes :
 - "*Run if logged-on user's security context (user policy option)*"
 - "*Item-level targetting*"
-Dans le but d'appliquer cette GPO quand l'utilisateur se connecte. Cliquez ensuite sur "*Targetting ...*".
+Dans le but d'appliquer cette GPO quand l'utilisateur se connecte. Cliquez ensuite sur "*Targetting ...*". C'est dans ce nouveau menu où nous allons faire en sorte que seulement les utilisateurs dans le groupe "*HR*" auront un disque réseau.
+Si nous ne mettons pas cette règle, tous les utilisateurs de l'OU verront le disque, mais seuls-ceux dans le groupe pourront l'ouvrir/modifier ([voir partage réseau](https://github.com/Hellisse/Admin-Reseau/wiki/Labo-4#file-sharing-)).
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c36fb432-f572-4d5b-8696-04bdc17e21f1)
 
-Dans le nouveau menu cliquez sur "*New Item*" et sur "*Organizational Unit*".
+Dans le nouveau menu cliquez sur "*New Item*" et sur "*Security Group*".
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4ecb9074-498f-45bb-bd40-cfe82e77ed35)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4d816076-a09f-463b-89c1-a1ec38abc3e5)
 
-Dans le nouveau menu, cliquez sur les 3 petits points aller chercher votre OU.
+Dans le champ "*Group*" écrivez le nom du groupe des ressources humaines, donc pour nous "*HR*". Cliquez ensuite sur "*Ok*".
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/dc9f6f8c-0f18-45f8-9f36-3338477142d2)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ef1352d9-3a62-4c73-95bf-e9d538e23d47)
 
-Et dans le nouveau, double cliquez sur votre OU.
-
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/9f43e8a4-3800-4eb9-a3ac-522279201755)
-
-Cliquez sur "*Ok*" et sur "*Apply*" et sur "*Ok*".
-
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1440d173-6147-4a6e-aafa-661726b4a8bf)
 
 
 
