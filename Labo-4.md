@@ -132,7 +132,27 @@ Dans le champ "*Group*" écrivez le nom du groupe des ressources humaines, donc 
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ef1352d9-3a62-4c73-95bf-e9d538e23d47)
 
+Cliquez ensuite sur "*Apply*" et puis sur "*Ok*".
 
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/96fa007d-0786-4636-9763-9bafc7a9a8f8)
 
+Nous avons maintenant configurer la création automatique du disque réseau. Il est temps de tester ça !
+Connectez-vous avec à la session de l'utilisateur dont nous avons donné les accès.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/9668f517-f706-4148-8035-14acb2aff89b)
+
+Ouvrez l'explorateur de fichier et allez dans "*This PC*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6abaaa9e-d4b4-41eb-a8b7-6c0adcaa72a6)
+
+Vous devrez trouver le nouveau disque réseau : 
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e14d1625-395b-4caa-b137-acbdd161c6e5)
+
+Si vous essayez d'y entrer, vous devriez voir les fichiers `.csv` et il vous aurez la possibilité de les éditer :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/d9c23f47-fa18-4edb-a258-f86b77267713)
+
+</details>
 
 
