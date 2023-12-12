@@ -155,4 +155,10 @@ Si vous essayez d'y entrer, vous devriez voir les fichiers `.csv` et il vous aur
 
 </details>
 
+## Lancement des scripts :
+<details>
+<summary>Lancement des scripts</summary>
+
+Maintenant qu'il est possible pour un membre des ressources humaines d'éditer les données des scripts, il faut qu'ils soient lancés automatiquement toutes les heures. 
+Normalement, cette étape est déjà réalisé si vous avez utiliser le répertoire utilisé à l'étape [Scripting](https://github.com/Hellisse/Admin-Reseau/wiki/LABO-3#scripting-) et [Création des tâches](https://github.com/Hellisse/Admin-Reseau/wiki/LABO-3#cr%C3%A9ation-des-t%C3%A2ches-) comme répertoire pour votre réseau.
 
