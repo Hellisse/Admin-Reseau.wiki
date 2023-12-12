@@ -44,12 +44,49 @@ Maintenant, que notre groupe a été ajouté, on va éditer ses permissions sur 
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/98055f66-3836-4825-8334-547dc82dca68)
 
-Le nouveau panel nous montre comment accéder à notre dossier, notez bien le lien. De mon côté c'est : `\\WIN-DOV0S48OCV6\HR-Shared`. Une fois que vous avez noté, vous pouvez cliquer sur "*Done*".
+Le nouveau panel nous montre comment accéder à notre dossier, notez bien le lien. De mon côté c'est : `\\WIN-DOV0S48OCV6\Scripts`. Une fois que vous avez noté, vous pouvez cliquer sur "*Done*".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/86a9a655-fbd9-4479-b562-392ad29ac191)
 
 Si vous avez créer un nouveau dossier, glissez vos fichiers `.csv` dans le dossier et changez dans les scripts, la location des `.csv`.
 </details>
+
+## Partage réseau automatique
+<details>
+<summary>Partage réseau automatique</summary>
+
+On va, maintenant, faire en sorte que lorsqu'un utilisateur (*du groupe "HR"*) se connecte le partage de réseau se fasse automatiquement.
+Pour se faire on va devoir créer une Organizational Unit et mettre notre groupe "*HR*" et appliquer une Group Policy Object à cette OU.
+
+Retournez dans le "*Server Manager*". Cliquez sur "*Tools*" et ensuite sur "*Active Directory Users and Computers*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b2b7bbfb-d156-49d1-a987-dfc424751738)
+
+On va maintenant créer une nouvelle OU. Faites un clique droit sur le suffix du domaine, cliquez sur "*New*" et puis sur "*Organizational Unit*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/ec88c0b2-8ed0-45dd-ad5a-4b1f62753e01)
+
+Le nouveau panel nous permet de la nommer, pour plus de faciliter on va la nommer "*HR-OU*". Cliquez ensuite sur "*Ok*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/94b727fc-aea4-4df8-9f33-f15d315fade3)
+
+On va maintenant ajouter le groupe "*HR*" dans la OU "*HR-OU*". Cliquez sur le suffixe de votre domaine pour afficher les groupes et déplacer (*via un grab-and-drop*) le group dans l'OU.
+Il devrait maintenant se trouver dans l'OU lorsque vous cliquez dessus.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/9764cc6e-ce32-426c-9606-9f141b392fbc)
+
+On peut maintenant fermer ce menu et retournez sur le server manager. On va créer la GPO pour créer automatiquement le disque réseau.
+Cliquez sur "*Tools*" et ensuite sur "*Group Policy Management*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/6545def5-2cf9-4b3b-8f97-81fb03a8db4e)
+
+Déroulez les menus "*Forest: <votre domaine>*"*", "*Domains*", votre domaine et normalement vous devriez voir votre OU "*HR-OU*" et cliquez sur "*Create new GPO in this domain, and Link it here ...*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/bd5ded47-33c3-40f4-a188-f0215c753448)
+
+
+
+
 
 
 
