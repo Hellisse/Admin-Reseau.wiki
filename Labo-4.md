@@ -26,13 +26,11 @@ Dans le nouveau panel, dans le champ entrez "*HR*", par mesure de sécurité, cl
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/76f8c1c6-d6e5-4dc9-bcbe-4f169a40a94a)
 
-Rendez-vous maintenant dans l'explorateur de fichier et créer un dossier. Ce sera là notre dossier partagé, créez donc où bon vous semble et nommez le comme vous voulez aussi. De mon côté, je vais le créer dans `C:\` sous le nom `HR-Shared`.
-
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1a92c8ce-7db9-4756-896c-b263ff4d54db)
+Rendez-vous maintenant dans l'explorateur de fichier et créer un dossier. Ce sera là notre dossier partagé, créez donc où bon vous semble et nommez le comme vous voulez aussi. De mon côté, je vais garder le dossier où j'avais déjà stocké mes fichiers `.csv.` afin de ne pas modifier les scripts.
 
 On va maintenant activer le partage. Faites un clique droit sur votre nouveau dossier et cliquez sur "*Properties*".
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/b7505860-8156-4c97-89ea-9e12a56f5994)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/0929889d-6b08-4cb2-bd9d-41c5e49ddccd)
 
 Dans ce nouveau menu, allez dans l'onglet "*Share*" et cliquez sur le bouton "*Share*".
 
@@ -41,4 +39,17 @@ Dans ce nouveau menu, allez dans l'onglet "*Share*" et cliquez sur le bouton "*S
 Le nouveau panel vous permet d'ajouter des permissions lectures/écritures à des utilisateurs ou des groupes. C'est parfait, c'est ce que nous voulons. Tapez le nom du groupe des RH (*donc "HR"*) et cliquez sur "*Add*".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f22d80ad-ec4e-4172-8523-a66e880f1169)
+
+Maintenant, que notre groupe a été ajouté, on va éditer ses permissions sur le dossier. Cliquez sur "*Read*" (*qui sont ses permissions actuelles*"). On va sélectionner "*Read/write*", car on veut que les HR puissent moifier les fichiers `.csv` qui sont utilisés pour les scripts d'ajout/suppression d'utilisateur. Cliquez ensuite sur "*Share*". 
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/98055f66-3836-4825-8334-547dc82dca68)
+
+Le nouveau panel nous montre comment accéder à notre dossier, notez bien le lien. De mon côté c'est : `\\WIN-DOV0S48OCV6\HR-Shared`. Une fois que vous avez noté, vous pouvez cliquer sur "*Done*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/86a9a655-fbd9-4479-b562-392ad29ac191)
+
+Si vous avez créer un nouveau dossier, glissez vos fichiers `.csv` dans le dossier et changez dans les scripts, la location des `.csv`.
+</details>
+
+
 
