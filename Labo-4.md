@@ -84,8 +84,51 @@ Déroulez les menus "*Forest: <votre domaine>*"*", "*Domains*", votre domaine et
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/bd5ded47-33c3-40f4-a188-f0215c753448)
 
+Le nouveau panel vous permet de donner votre GPO, on va la nommer "*HR OU Network Share*". Cliquez ensuite sur "*Ok*".
 
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/25af72f0-e04e-473f-a092-1dc5dff3844b)
 
+Votre GPO devrait mainteant apparaître, faites un clique droit dessus et cliquez sur "*Edit*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/a0ba776b-d6b0-4635-8845-50413611f37e)
+
+Dans ce nouveau menu, déroulez les menus "*User configuration*", "*Preferences*", "*Windows Settings*" et cliquez sur "*Drive Maps*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/036c1a9e-ac1b-470b-ab1d-a0aefd17261d)
+
+Dans le nouveau menu bleu, faires un clique droit, cliquez sur "*New*" et sur "*Mapped Drive*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/18f52d17-5c9c-4bdf-b525-22235b8bf20a)
+
+Dans le nouveau panel :
+- dans le champ "*location*", mettez le lien vers le disque réseau que vous avez obtenu précédemment (*donc pour moi `\\WIN-DOV0S48OCV6\Scripts`*).
+- dans "*Drive Letter*", laissez cochée "*Use*" et choisez une lettre de votre choix.
+Cliquez sur "**Apply*" et allez dans l'onglet "*Common*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/e9acdf21-4f37-45cb-bc01-f93685dc95af)
+
+Cochez les 2 options suivantes :
+- "*Run if logged-on user's security context (user policy option)*"
+- "*Item-level targetting*"
+Dans le but d'appliquer cette GPO quand l'utilisateur se connecte. Cliquez ensuite sur "*Targetting ...*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c36fb432-f572-4d5b-8696-04bdc17e21f1)
+
+Dans le nouveau menu cliquez sur "*New Item*" et sur "*Organizational Unit*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/4ecb9074-498f-45bb-bd40-cfe82e77ed35)
+
+Dans le nouveau menu, cliquez sur les 3 petits points aller chercher votre OU.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/dc9f6f8c-0f18-45f8-9f36-3338477142d2)
+
+Et dans le nouveau, double cliquez sur votre OU.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/9f43e8a4-3800-4eb9-a3ac-522279201755)
+
+Cliquez sur "*Ok*" et sur "*Apply*" et sur "*Ok*".
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/1440d173-6147-4a6e-aafa-661726b4a8bf)
 
 
 
