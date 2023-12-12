@@ -34,7 +34,7 @@ On va maintenant activer le partage. Faites un clique droit sur votre nouveau do
 
 Dans ce nouveau menu, allez dans l'onglet "*Share*" et cliquez sur le bouton "*Share*".
 
-![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/5e038a43-b47f-4d27-a084-f7de0f467e3c)
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/cd6dafa2-3caf-4d5a-99d1-5f8746d75c3a)
 
 Le nouveau panel vous permet d'ajouter des permissions lectures/écritures à des utilisateurs ou des groupes. C'est parfait, c'est ce que nous voulons. Tapez le nom du groupe des RH (*donc "HR"*) et cliquez sur "*Add*".
 
