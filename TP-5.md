@@ -82,4 +82,11 @@ Et une deuxième avec les informations votre esx de d'habitude.
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c460b6e5-a601-4343-a2ec-7f5487a94372)
 
+On va maintenant activer le vmotion sur les vmkernel des 2 esx. 
+Sélectionner l'un des 2 esx et aller dans "*configure*" -> "*networking*" -> "*vmkernel adapter*" et cliquez sur les 3 petits points à côté du vmkernel management network (normalement le vmk0) et faites de même pour l'autre esx.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/a3669508-b1f6-414c-a5e8-7c13cf264272)
+
+
+</details>
 
