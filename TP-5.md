@@ -13,7 +13,7 @@ Ensuite aller dans IPV4 configuration pour mettre l'ip en statique en `172.31.20
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/cc1b5007-432c-4460-9663-655bead948ce)
 
-On peut maintenant aller à son adresse via [https://172.31.201.210/](https://172.31.201.210/).
+On peut maintenant aller à son adresse via [https://172.31.201.110/](https://172.31.201.110/).
 </details>
 
 ## Mise en réseau
@@ -81,6 +81,16 @@ Toujours dans "*actions*", cliquez sur "*add hosts*". Dans "*hostname*", mettez 
 Et une deuxième avec les informations votre esx de d'habitude. 
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/c460b6e5-a601-4343-a2ec-7f5487a94372)
+
+Avant d'activer le vmotion, on doit modifier les 2 esx.
+Dans l'ancien esx -> networking -> VMkernel NICs -> supprimer le vm vmotion (normalemement le vmk1).
+
+Dans le nouvel asx, aller dans networking -> port group et mettre tous les VLAN ID à 0 sauf celui du "VMs". Aller dans l'onglet "VMkernel NICs" et modifier l'adresse du SAN et la mettre en `10.0.1.121`.
+
+Aller dans "Virtual Switch" (tjr dans le nouvel esx), modifier les paramètres du switch VMs et cocher tout "accept" dans "Security"
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/3728eeda-7995-44b0-879b-820bc465f818)
+
 
 On va maintenant activer le vmotion sur les vmkernel des 2 esx. 
 Sélectionner l'un des 2 esx et aller dans "*configure*" -> "*networking*" -> "*vmkernel adapter*" et cliquez sur les 3 petits points à côté du vmkernel management network (normalement le vmk0) et faites de même pour l'autre esx.
