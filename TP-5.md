@@ -104,6 +104,19 @@ Chochez "*vMotion*" et cliquez sur "*Ok*", faites de même pour l'autre esx.
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/d8365ea7-af60-4016-bbf3-2dfc4f876595)
 
+On va maintenant quitter le mode maintenance, faites un clique droit sur un esx -> "maintenance mode" -> "exit maintenance mode" et faites de même pour l'autre esx.
 
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/76a9d318-b6b5-4606-8692-134507c9dd79)
+
+Vérifiez que SSH est bien activé dans "*configure*" -> "*system*" sur les 2 esx.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/f1b5820f-77a9-4ba4-a322-53d021f531e5)
+
+On va maintenant, migrer une VM, faites un clique droit -> "migrate" 
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/965fb00f-a13a-4c31-a0a9-6e37d08fd75c)
+
+Laissez sélectionné "*Change computer resource only*", cliquez sur "*Next*". Sélectionnez le nouvel esx, cliquez sur "*Next*".
+Pour le réseau, sélectionnez le seul disponible (VMs) et cliquez sur "*Finish*". La VM devrait être migré.
 </details>
 
