@@ -117,6 +117,6 @@ On va maintenant, migrer une VM, faites un clique droit -> "migrate"
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/965fb00f-a13a-4c31-a0a9-6e37d08fd75c)
 
 Laissez sélectionné "*Change computer resource only*", cliquez sur "*Next*". Sélectionnez le nouvel esx, cliquez sur "*Next*".
-Pour le réseau, sélectionnez le seul disponible (VMs) et cliquez sur "*Finish*". La VM devrait être migré.
+Pour le réseau, sélectionnez le seul disponible (VMs) et cliquez sur "*Finish*". La VM devrait être migrée.
 </details>
 
