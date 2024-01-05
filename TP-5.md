@@ -85,17 +85,24 @@ Et une deuxième avec les informations votre esx de d'habitude.
 Avant d'activer le vmotion, on doit modifier les 2 esx.
 Dans l'ancien esx -> networking -> VMkernel NICs -> supprimer le vm vmotion (normalemement le vmk1).
 
-Dans le nouvel asx, aller dans networking -> port group et mettre tous les VLAN ID à 0 sauf celui du "VMs". Aller dans l'onglet "VMkernel NICs" et modifier l'adresse du SAN et la mettre en `10.0.1.121`.
+Dans le nouvel esx, aller dans networking -> port group et mettre tous les VLAN ID à 0 sauf celui du "VMs". Aller dans l'onglet "VMkernel NICs" et modifier l'adresse du SAN et la mettre en `10.0.1.121`.
 
-Aller dans "Virtual Switch" (tjr dans le nouvel esx), modifier les paramètres du switch VMs et cocher tout "accept" dans "Security"
+Aller dans "Virtual Switch" (tjr dans le nouvel esx), modifier les paramètres du switch VMs et cocher tout "accept" dans "Security".
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/3728eeda-7995-44b0-879b-820bc465f818)
 
+Sur vos 2 esx, vous devriez voir les 2 datastores dans "storage" :
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/67b97f59-849d-406c-9e87-18983f1db015)
 
 On va maintenant activer le vmotion sur les vmkernel des 2 esx. 
-Sélectionner l'un des 2 esx et aller dans "*configure*" -> "*networking*" -> "*vmkernel adapter*" et cliquez sur les 3 petits points à côté du vmkernel management network (normalement le vmk0) et faites de même pour l'autre esx.
+Sélectionner l'un des 2 esx et aller dans "*configure*" -> "*networking*" -> "*vmkernel adapter*" et cliquez sur les 3 petits points à côté du vmkernel management network (normalement le vmk0).
 
 ![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/a3669508-b1f6-414c-a5e8-7c13cf264272)
+
+Chochez "*vMotion*" et cliquez sur "*Ok*", faites de même pour l'autre esx.
+
+![image](https://github.com/Hellisse/Admin-Reseau/assets/67206102/d8365ea7-af60-4016-bbf3-2dfc4f876595)
 
 
 </details>
